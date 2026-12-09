@@ -1,0 +1,2688 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+public/
+  favicon.svg
+  icons.svg
+src/
+  assets/
+    hero.png
+    react.svg
+    vite.svg
+  App.css
+  App.tsx
+  index.css
+  main.tsx
+.gitignore
+eslint.config.js
+index.html
+package.json
+postcss.config.js
+README.md
+tailwind.config.js
+tsconfig.app.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="public/favicon.svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" fill="none" viewBox="0 0 48 46"><path fill="#863bff" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z" style="fill:#863bff;fill:color(display-p3 .5252 .23 1);fill-opacity:1"/><mask id="a" width="48" height="46" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M25.842 44.938c-.664.844-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.183c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.498 0-3.579-1.842-3.579H1.133c-.92 0-1.456-1.04-.92-1.787L9.91.473c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.578 1.842 3.578h11.377c.943 0 1.473 1.088.89 1.832L25.843 44.94z" style="fill:#000;fill-opacity:1"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#ede6ff" rx="5.508" ry="14.704" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -4.47 31.516)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#ede6ff" rx="10.399" ry="29.851" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -39.328 7.883)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#7e14ff" rx="5.508" ry="30.487" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -25.913 -14.639)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -32.644 -3.334)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -34.34 30.47)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#ede6ff" rx="14.072" ry="22.078" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="rotate(93.35 24.506 48.493)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx=".387" cy="8.972" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(39.51 .387 8.972)"/></g><g filter="url(#k)"><ellipse cx="47.523" cy="-6.092" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 47.523 -6.092)"/></g><g filter="url(#l)"><ellipse cx="41.412" cy="6.333" fill="#47bfff" rx="5.971" ry="9.665" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 41.412 6.333)"/></g><g filter="url(#m)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#n)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#o)"><ellipse cx="35.651" cy="29.907" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 35.651 29.907)"/></g><g filter="url(#p)"><ellipse cx="38.418" cy="32.4" fill="#47bfff" rx="5.971" ry="15.297" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 38.418 32.4)"/></g></g><defs><filter id="b" width="60.045" height="41.654" x="-19.77" y="16.149" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-54.613" y="-7.533" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-49.64" y="2.03" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-45.045" y="20.029" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-43.513" y="21.178" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="15.756" y="-17.901" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-27.636" y="-22.853" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="20.116" y="-38.415" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="24.641" y="-11.323" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="8.244" y="-2.416" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="18.713" y="10.588" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter></defs></svg>
+</file>
+
+<file path="public/icons.svg">
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bluesky-icon" viewBox="0 0 16 17">
+    <g clip-path="url(#bluesky-clip)"><path fill="#08060d" d="M7.75 7.735c-.693-1.348-2.58-3.86-4.334-5.097-1.68-1.187-2.32-.981-2.74-.79C.188 2.065.1 2.812.1 3.251s.241 3.602.398 4.13c.52 1.744 2.367 2.333 4.07 2.145-2.495.37-4.71 1.278-1.805 4.512 3.196 3.309 4.38-.71 4.987-2.746.608 2.036 1.307 5.91 4.93 2.746 2.72-2.746.747-4.143-1.747-4.512 1.702.189 3.55-.4 4.07-2.145.156-.528.397-3.691.397-4.13s-.088-1.186-.575-1.406c-.42-.19-1.06-.395-2.741.79-1.755 1.24-3.64 3.752-4.334 5.099"/></g>
+    <defs><clipPath id="bluesky-clip"><path fill="#fff" d="M.1.85h15.3v15.3H.1z"/></clipPath></defs>
+  </symbol>
+  <symbol id="discord-icon" viewBox="0 0 20 19">
+    <path fill="#08060d" d="M16.224 3.768a14.5 14.5 0 0 0-3.67-1.153c-.158.286-.343.67-.47.976a13.5 13.5 0 0 0-4.067 0c-.128-.306-.317-.69-.476-.976A14.4 14.4 0 0 0 3.868 3.77C1.546 7.28.916 10.703 1.231 14.077a14.7 14.7 0 0 0 4.5 2.306q.545-.748.965-1.587a9.5 9.5 0 0 1-1.518-.74q.191-.14.372-.293c2.927 1.369 6.107 1.369 8.999 0q.183.152.372.294-.723.437-1.52.74.418.838.963 1.588a14.6 14.6 0 0 0 4.504-2.308c.37-3.911-.63-7.302-2.644-10.309m-9.13 8.234c-.878 0-1.599-.82-1.599-1.82 0-.998.705-1.82 1.6-1.82.894 0 1.614.82 1.599 1.82.001 1-.705 1.82-1.6 1.82m5.91 0c-.878 0-1.599-.82-1.599-1.82 0-.998.705-1.82 1.6-1.82.893 0 1.614.82 1.599 1.82 0 1-.706 1.82-1.6 1.82"/>
+  </symbol>
+  <symbol id="documentation-icon" viewBox="0 0 21 20">
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="m15.5 13.333 1.533 1.322c.645.555.967.833.967 1.178s-.322.623-.967 1.179L15.5 18.333m-3.333-5-1.534 1.322c-.644.555-.966.833-.966 1.178s.322.623.966 1.179l1.534 1.321"/>
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M17.167 10.836v-4.32c0-1.41 0-2.117-.224-2.68-.359-.906-1.118-1.621-2.08-1.96-.599-.21-1.349-.21-2.848-.21-2.623 0-3.935 0-4.983.369-1.684.591-3.013 1.842-3.641 3.428C3 6.449 3 7.684 3 10.154v2.122c0 2.558 0 3.838.706 4.726q.306.383.713.671c.76.536 1.79.64 3.581.66"/>
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M3 10a2.78 2.78 0 0 1 2.778-2.778c.555 0 1.209.097 1.748-.047.48-.129.854-.503.982-.982.145-.54.048-1.194.048-1.749a2.78 2.78 0 0 1 2.777-2.777"/>
+  </symbol>
+  <symbol id="github-icon" viewBox="0 0 19 19">
+    <path fill="#08060d" fill-rule="evenodd" d="M9.356 1.85C5.05 1.85 1.57 5.356 1.57 9.694a7.84 7.84 0 0 0 5.324 7.44c.387.079.528-.168.528-.376 0-.182-.013-.805-.013-1.454-2.165.467-2.616-.935-2.616-.935-.349-.91-.864-1.143-.864-1.143-.71-.48.051-.48.051-.48.787.051 1.2.805 1.2.805.695 1.194 1.817.857 2.268.649.064-.507.27-.857.49-1.052-1.728-.182-3.545-.857-3.545-3.87 0-.857.31-1.558.8-2.104-.078-.195-.349-1 .077-2.078 0 0 .657-.208 2.14.805a7.5 7.5 0 0 1 1.946-.26c.657 0 1.328.092 1.946.26 1.483-1.013 2.14-.805 2.14-.805.426 1.078.155 1.883.078 2.078.502.546.799 1.247.799 2.104 0 3.013-1.818 3.675-3.558 3.87.284.247.528.714.528 1.454 0 1.052-.012 1.896-.012 2.156 0 .208.142.455.528.377a7.84 7.84 0 0 0 5.324-7.441c.013-4.338-3.48-7.844-7.773-7.844" clip-rule="evenodd"/>
+  </symbol>
+  <symbol id="social-icon" viewBox="0 0 20 20">
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M12.5 6.667a4.167 4.167 0 1 0-8.334 0 4.167 4.167 0 0 0 8.334 0"/>
+    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M2.5 16.667a5.833 5.833 0 0 1 8.75-5.053m3.837.474.513 1.035c.07.144.257.282.414.309l.93.155c.596.1.736.536.307.965l-.723.73a.64.64 0 0 0-.152.531l.207.903c.164.715-.213.991-.84.618l-.872-.52a.63.63 0 0 0-.577 0l-.872.52c-.624.373-1.003.094-.84-.618l.207-.903a.64.64 0 0 0-.152-.532l-.723-.729c-.426-.43-.289-.864.306-.964l.93-.156a.64.64 0 0 0 .412-.31l.513-1.034c.28-.562.735-.562 1.012 0"/>
+  </symbol>
+  <symbol id="x-icon" viewBox="0 0 19 19">
+    <path fill="#08060d" fill-rule="evenodd" d="M1.893 1.98c.052.072 1.245 1.769 2.653 3.77l2.892 4.114c.183.261.333.48.333.486s-.068.089-.152.183l-.522.593-.765.867-3.597 4.087c-.375.426-.734.834-.798.905a1 1 0 0 0-.118.148c0 .01.236.017.664.017h.663l.729-.83c.4-.457.796-.906.879-.999a692 692 0 0 0 1.794-2.038c.034-.037.301-.34.594-.675l.551-.624.345-.392a7 7 0 0 1 .34-.374c.006 0 .93 1.306 2.052 2.903l2.084 2.965.045.063h2.275c1.87 0 2.273-.003 2.266-.021-.008-.02-1.098-1.572-3.894-5.547-2.013-2.862-2.28-3.246-2.273-3.266.008-.019.282-.332 2.085-2.38l2-2.274 1.567-1.782c.022-.028-.016-.03-.65-.03h-.674l-.3.342a871 871 0 0 1-1.782 2.025c-.067.075-.405.458-.75.852a100 100 0 0 1-.803.91c-.148.172-.299.344-.99 1.127-.304.343-.32.358-.345.327-.015-.019-.904-1.282-1.976-2.808L6.365 1.85H1.8zm1.782.91 8.078 11.294c.772 1.08 1.413 1.973 1.425 1.984.016.017.241.02 1.05.017l1.03-.004-2.694-3.766L7.796 5.75 5.722 2.852l-1.039-.004-1.039-.004z" clip-rule="evenodd"/>
+  </symbol>
+</svg>
+</file>
+
+<file path="src/assets/react.svg">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="35.93" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 228"><path fill="#00D8FF" d="M210.483 73.824a171.49 171.49 0 0 0-8.24-2.597c.465-1.9.893-3.777 1.273-5.621c6.238-30.281 2.16-54.676-11.769-62.708c-13.355-7.7-35.196.329-57.254 19.526a171.23 171.23 0 0 0-6.375 5.848a155.866 155.866 0 0 0-4.241-3.917C100.759 3.829 77.587-4.822 63.673 3.233C50.33 10.957 46.379 33.89 51.995 62.588a170.974 170.974 0 0 0 1.892 8.48c-3.28.932-6.445 1.924-9.474 2.98C17.309 83.498 0 98.307 0 113.668c0 15.865 18.582 31.778 46.812 41.427a145.52 145.52 0 0 0 6.921 2.165a167.467 167.467 0 0 0-2.01 9.138c-5.354 28.2-1.173 50.591 12.134 58.266c13.744 7.926 36.812-.22 59.273-19.855a145.567 145.567 0 0 0 5.342-4.923a168.064 168.064 0 0 0 6.92 6.314c21.758 18.722 43.246 26.282 56.54 18.586c13.731-7.949 18.194-32.003 12.4-61.268a145.016 145.016 0 0 0-1.535-6.842c1.62-.48 3.21-.974 4.76-1.488c29.348-9.723 48.443-25.443 48.443-41.52c0-15.417-17.868-30.326-45.517-39.844Zm-6.365 70.984c-1.4.463-2.836.91-4.3 1.345c-3.24-10.257-7.612-21.163-12.963-32.432c5.106-11 9.31-21.767 12.459-31.957c2.619.758 5.16 1.557 7.61 2.4c23.69 8.156 38.14 20.213 38.14 29.504c0 9.896-15.606 22.743-40.946 31.14Zm-10.514 20.834c2.562 12.94 2.927 24.64 1.23 33.787c-1.524 8.219-4.59 13.698-8.382 15.893c-8.067 4.67-25.32-1.4-43.927-17.412a156.726 156.726 0 0 1-6.437-5.87c7.214-7.889 14.423-17.06 21.459-27.246c12.376-1.098 24.068-2.894 34.671-5.345a134.17 134.17 0 0 1 1.386 6.193ZM87.276 214.515c-7.882 2.783-14.16 2.863-17.955.675c-8.075-4.657-11.432-22.636-6.853-46.752a156.923 156.923 0 0 1 1.869-8.499c10.486 2.32 22.093 3.988 34.498 4.994c7.084 9.967 14.501 19.128 21.976 27.15a134.668 134.668 0 0 1-4.877 4.492c-9.933 8.682-19.886 14.842-28.658 17.94ZM50.35 144.747c-12.483-4.267-22.792-9.812-29.858-15.863c-6.35-5.437-9.555-10.836-9.555-15.216c0-9.322 13.897-21.212 37.076-29.293c2.813-.98 5.757-1.905 8.812-2.773c3.204 10.42 7.406 21.315 12.477 32.332c-5.137 11.18-9.399 22.249-12.634 32.792a134.718 134.718 0 0 1-6.318-1.979Zm12.378-84.26c-4.811-24.587-1.616-43.134 6.425-47.789c8.564-4.958 27.502 2.111 47.463 19.835a144.318 144.318 0 0 1 3.841 3.545c-7.438 7.987-14.787 17.08-21.808 26.988c-12.04 1.116-23.565 2.908-34.161 5.309a160.342 160.342 0 0 1-1.76-7.887Zm110.427 27.268a347.8 347.8 0 0 0-7.785-12.803c8.168 1.033 15.994 2.404 23.343 4.08c-2.206 7.072-4.956 14.465-8.193 22.045a381.151 381.151 0 0 0-7.365-13.322Zm-45.032-43.861c5.044 5.465 10.096 11.566 15.065 18.186a322.04 322.04 0 0 0-30.257-.006c4.974-6.559 10.069-12.652 15.192-18.18ZM82.802 87.83a323.167 323.167 0 0 0-7.227 13.238c-3.184-7.553-5.909-14.98-8.134-22.152c7.304-1.634 15.093-2.97 23.209-3.984a321.524 321.524 0 0 0-7.848 12.897Zm8.081 65.352c-8.385-.936-16.291-2.203-23.593-3.793c2.26-7.3 5.045-14.885 8.298-22.6a321.187 321.187 0 0 0 7.257 13.246c2.594 4.48 5.28 8.868 8.038 13.147Zm37.542 31.03c-5.184-5.592-10.354-11.779-15.403-18.433c4.902.192 9.899.29 14.978.29c5.218 0 10.376-.117 15.453-.343c-4.985 6.774-10.018 12.97-15.028 18.486Zm52.198-57.817c3.422 7.8 6.306 15.345 8.596 22.52c-7.422 1.694-15.436 3.058-23.88 4.071a382.417 382.417 0 0 0 7.859-13.026a347.403 347.403 0 0 0 7.425-13.565Zm-16.898 8.101a358.557 358.557 0 0 1-12.281 19.815a329.4 329.4 0 0 1-23.444.823c-7.967 0-15.716-.248-23.178-.732a310.202 310.202 0 0 1-12.513-19.846h.001a307.41 307.41 0 0 1-10.923-20.627a310.278 310.278 0 0 1 10.89-20.637l-.001.001a307.318 307.318 0 0 1 12.413-19.761c7.613-.576 15.42-.876 23.31-.876H128c7.926 0 15.743.303 23.354.883a329.357 329.357 0 0 1 12.335 19.695a358.489 358.489 0 0 1 11.036 20.54a329.472 329.472 0 0 1-11 20.722Zm22.56-122.124c8.572 4.944 11.906 24.881 6.52 51.026c-.344 1.668-.73 3.367-1.15 5.09c-10.622-2.452-22.155-4.275-34.23-5.408c-7.034-10.017-14.323-19.124-21.64-27.008a160.789 160.789 0 0 1 5.888-5.4c18.9-16.447 36.564-22.941 44.612-18.3ZM128 90.808c12.625 0 22.86 10.235 22.86 22.86s-10.235 22.86-22.86 22.86s-22.86-10.235-22.86-22.86s10.235-22.86 22.86-22.86Z"></path></svg>
+</file>
+
+<file path="src/assets/vite.svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
+</file>
+
+<file path="src/App.css">
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+  }
+
+  .framework {
+    z-index: 1;
+    top: 34px;
+    height: 28px;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
+      scale(1.4);
+  }
+
+  .vite {
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
+      scale(0.8);
+  }
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  .icon {
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#docs {
+  border-right: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+
+  .logo {
+    height: 18px;
+  }
+
+  a {
+    color: var(--text-h);
+    font-size: 16px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    display: flex;
+    padding: 6px 12px;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: box-shadow 0.3s;
+
+    &:hover {
+      box-shadow: var(--shadow);
+    }
+    .button-icon {
+      height: 18px;
+      width: 18px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      flex: 1 1 calc(50% - 8px);
+    }
+
+    a {
+      width: 100%;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+  }
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+</file>
+
+<file path="src/App.tsx">
+import React, { useState, useMemo } from 'react';
+import {
+  LayoutDashboard,
+  Users,
+  Ticket,
+  ArrowDownCircle,
+  ArrowUpCircle,
+  Disc,
+  Share2,
+  Award,
+  Settings,
+  Search,
+  CheckCircle2,
+  Eye,
+  Edit3,
+  Plus,
+  ShieldCheck,
+  Wallet,
+  AlertTriangle,
+  X,
+  Lock,
+  Unlock,
+  Layers,
+  Menu
+} from 'lucide-react';
+
+// ==========================================
+// INITIAL MOCK DATA FOR FULL ADMIN CONTROL
+// ==========================================
+
+const INITIAL_TICKET_PACKAGES = [
+  { id: 't1', name: 'Metro Tix', price: 500, profitPercent: 5, dailyIncome: 25, validityDays: 30, status: 'active', totalSold: 142, activeHolders: 118 },
+  { id: 't2', name: 'Express Tix', price: 1000, profitPercent: 5, dailyIncome: 50, validityDays: 30, status: 'active', totalSold: 98, activeHolders: 84 },
+  { id: 't3', name: 'Business Tix', price: 1500, profitPercent: 6, dailyIncome: 90, validityDays: 30, status: 'active', totalSold: 64, activeHolders: 59 },
+  { id: 't4', name: 'Executive Tix', price: 2000, profitPercent: 6, dailyIncome: 120, validityDays: 30, status: 'active', totalSold: 51, activeHolders: 47 },
+  { id: 't5', name: 'First Class Tix', price: 5000, profitPercent: 7, dailyIncome: 350, validityDays: 30, status: 'active', totalSold: 29, activeHolders: 26 },
+  { id: 't6', name: 'Royal Charter', price: 10000, profitPercent: 7, dailyIncome: 700, validityDays: 30, status: 'active', totalSold: 14, activeHolders: 13 },
+  { id: 't7', name: 'Imperial Jet', price: 25000, profitPercent: 8, dailyIncome: 2000, validityDays: 30, status: 'active', totalSold: 6, activeHolders: 6 },
+  { id: 't8', name: 'Prestige Golden', price: 100000, profitPercent: 8, dailyIncome: 8000, validityDays: 30, status: 'active', totalSold: 2, activeHolders: 2 },
+];
+
+const INITIAL_USERS = [
+  {
+    id: 'USR-1001',
+    name: 'আরিফুর রহমান',
+    phone: '01712345678',
+    email: 'arifur.tix@gmail.com',
+    referCode: 'TIX789',
+    referredBy: 'ADMIN',
+    joinDate: '২০২৬-১১-১৫',
+    status: 'active',
+    balance: 2450,
+    totalDeposit: 8500,
+    totalWithdraw: 4200,
+    spinsAvailable: 3,
+    walletInfo: { method: 'bKash', number: '01712345678' },
+    ticketsOwned: [
+      { serial: '#TIX-88210', name: 'Business Tix', price: 1500, dailyIncome: 90, buyDate: '২০২৬-১১-২০', daysLeft: 13, status: 'active' },
+      { serial: '#TIX-91044', name: 'First Class Tix', price: 5000, dailyIncome: 350, buyDate: '২০২৬-১১-২৮', daysLeft: 21, status: 'active' },
+      { serial: '#TIX-94512', name: 'Express Tix', price: 1000, dailyIncome: 50, buyDate: '২০২৬-১২-০২', daysLeft: 25, status: 'active' },
+    ],
+    referStats: {
+      level1: {
+        totalMembers: 8,
+        activeMembers: 6,
+        totalDeposit: 18500,
+        members: [
+          { name: 'সাকিব আল হাসান', phone: '01811223344', deposit: 5000, ticket: 'First Class Tix', active: true },
+          { name: 'তানজিলা আক্তার', phone: '01922334455', deposit: 2000, ticket: 'Executive Tix', active: true },
+          { name: 'মেহেদী হাসান', phone: '01633445566', deposit: 1500, ticket: 'Business Tix', active: true },
+          { name: 'নুসরাত জাহান', phone: '01544556677', deposit: 10000, ticket: 'Royal Charter', active: true },
+          { name: 'রাকিবুল ইসলাম', phone: '01755667788', deposit: 0, ticket: 'কোনো টিকিট নেই', active: false },
+        ]
+      },
+      level2: {
+        totalMembers: 14,
+        activeMembers: 9,
+        totalDeposit: 24000,
+        members: [
+          { name: 'ফাহিম শাহরিয়ার', phone: '01899887766', deposit: 5000, ticket: 'First Class Tix', active: true },
+          { name: 'সুমাইয়া ইসলাম', phone: '01766554433', deposit: 1500, ticket: 'Business Tix', active: true },
+          { name: 'জাহিদুল হক', phone: '01911002233', deposit: 500, ticket: 'Metro Tix', active: true },
+        ]
+      },
+      level3: {
+        totalMembers: 22,
+        activeMembers: 12,
+        totalDeposit: 19500,
+        members: [
+          { name: 'নাঈম আহমেদ', phone: '01677889900', deposit: 2000, ticket: 'Executive Tix', active: true },
+          { name: 'রিফাত হোসেন', phone: '01588990011', deposit: 1000, ticket: 'Express Tix', active: true },
+        ]
+      }
+    }
+  },
+  {
+    id: 'USR-1002',
+    name: 'নুসরাত জাহান',
+    phone: '01544556677',
+    email: 'nusrat.jahan@gmail.com',
+    referCode: 'TIX452',
+    referredBy: 'TIX789',
+    joinDate: '২০২৬-১১-১৮',
+    status: 'active',
+    balance: 4890,
+    totalDeposit: 12000,
+    totalWithdraw: 6500,
+    spinsAvailable: 5,
+    walletInfo: { method: 'Nagad', number: '01544556677' },
+    ticketsOwned: [
+      { serial: '#TIX-90112', name: 'Royal Charter', price: 10000, dailyIncome: 700, buyDate: '২০২৬-১১-২৫', daysLeft: 18, status: 'active' },
+      { serial: '#TIX-93201', name: 'Executive Tix', price: 2000, dailyIncome: 120, buyDate: '২০২৬-১২-০১', daysLeft: 24, status: 'active' },
+    ],
+    referStats: {
+      level1: {
+        totalMembers: 5,
+        activeMembers: 4,
+        totalDeposit: 11500,
+        members: [
+          { name: 'সাদিয়া আফরিন', phone: '01711009988', deposit: 5000, ticket: 'First Class Tix', active: true },
+          { name: 'কামরুল হাসান', phone: '01822009988', deposit: 1500, ticket: 'Business Tix', active: true },
+        ]
+      },
+      level2: {
+        totalMembers: 7,
+        activeMembers: 5,
+        totalDeposit: 8500,
+        members: [
+          { name: 'আশিকুর রহমান', phone: '01933009988', deposit: 2000, ticket: 'Executive Tix', active: true },
+        ]
+      },
+      level3: {
+        totalMembers: 4,
+        activeMembers: 2,
+        totalDeposit: 3000,
+        members: [
+          { name: 'তৌহিদুল ইসলাম', phone: '01644009988', deposit: 1500, ticket: 'Business Tix', active: true },
+        ]
+      }
+    }
+  },
+  {
+    id: 'USR-1003',
+    name: 'তানভীর আহমেদ',
+    phone: '01987654321',
+    email: 'tanvir.ahmed@gmail.com',
+    referCode: 'TIX910',
+    referredBy: 'TIX452',
+    joinDate: '২০২৬-১১-২৪',
+    status: 'suspended',
+    balance: 320,
+    totalDeposit: 500,
+    totalWithdraw: 0,
+    spinsAvailable: 0,
+    walletInfo: { method: 'bKash', number: '01987654321' },
+    ticketsOwned: [
+      { serial: '#TIX-85401', name: 'Metro Tix', price: 500, dailyIncome: 25, buyDate: '২০২৬-১১-২৪', daysLeft: 17, status: 'active' },
+    ],
+    referStats: {
+      level1: { totalMembers: 2, activeMembers: 0, totalDeposit: 0, members: [] },
+      level2: { totalMembers: 0, activeMembers: 0, totalDeposit: 0, members: [] },
+      level3: { totalMembers: 0, activeMembers: 0, totalDeposit: 0, members: [] },
+    }
+  }
+];
+
+const INITIAL_DEPOSITS = [
+  {
+    id: 'DEP-9041',
+    userId: 'USR-1001',
+    userName: 'আরিফুর রহমান',
+    phone: '01712345678',
+    method: 'bKash',
+    senderNumber: '01712345678',
+    trxId: 'BKH98A72KL',
+    amount: 5000,
+    time: 'আজ, দুপুর ২:১৫ PM',
+    status: 'pending'
+  },
+  {
+    id: 'DEP-9040',
+    userId: 'USR-1002',
+    userName: 'নুসরাত জাহান',
+    phone: '01544556677',
+    method: 'Nagad',
+    senderNumber: '01544556677',
+    trxId: 'NGD44109XP',
+    amount: 2000,
+    time: 'আজ, দুপুর ১:০৫ PM',
+    status: 'pending'
+  },
+  {
+    id: 'DEP-9039',
+    userId: 'USR-1001',
+    userName: 'আরিফুর রহমান',
+    phone: '01712345678',
+    method: 'bKash',
+    senderNumber: '01712345678',
+    trxId: 'BKH77120MM',
+    amount: 1500,
+    time: 'গতকাল, বিকাল ৫:৪০ PM',
+    status: 'approved'
+  }
+];
+
+const INITIAL_WITHDRAWALS = [
+  {
+    id: 'WTH-5082',
+    userId: 'USR-1002',
+    userName: 'নুসরাত জাহান',
+    phone: '01544556677',
+    method: 'Nagad',
+    accountNumber: '01544556677',
+    amount: 2000,
+    feePercent: 8,
+    feeAmount: 160,
+    netPayable: 1840,
+    time: 'আজ, দুপুর ৩:১০ PM',
+    status: 'pending'
+  },
+  {
+    id: 'WTH-5081',
+    userId: 'USR-1001',
+    userName: 'আরিফুর রহমান',
+    phone: '01712345678',
+    method: 'bKash',
+    accountNumber: '01712345678',
+    amount: 1200,
+    feePercent: 8,
+    feeAmount: 96,
+    netPayable: 1104,
+    time: 'আজ, দুপুর ১২:৩০ PM',
+    status: 'pending'
+  },
+  {
+    id: 'WTH-5080',
+    userId: 'USR-1001',
+    userName: 'আরিফুর রহমান',
+    phone: '01712345678',
+    method: 'bKash',
+    accountNumber: '01712345678',
+    amount: 3000,
+    feePercent: 8,
+    feeAmount: 240,
+    netPayable: 2760,
+    time: 'গতকাল, সন্ধ্যা ৬:১৫ PM',
+    status: 'approved'
+  }
+];
+
+const INITIAL_SPIN_SEGMENTS = [
+  { id: 's1', label: '৳10 Cash', amount: 10, probability: 35, color: '#3b82f6' },
+  { id: 's2', label: '৳25 Cash', amount: 25, probability: 25, color: '#10b981' },
+  { id: 's3', label: '৳50 Cash', amount: 50, probability: 18, color: '#f59e0b' },
+  { id: 's4', label: '৳100 Cash', amount: 100, probability: 10, color: '#8b5cf6' },
+  { id: 's5', label: '৳200 Cash', amount: 200, probability: 6, color: '#ec4899' },
+  { id: 's6', label: '৳500 Jackpot', amount: 500, probability: 3, color: '#ef4444' },
+  { id: 's7', label: '৳5 Bonus', amount: 5, probability: 2, color: '#64748b' },
+  { id: 's8', label: '৳1,000 Mega', amount: 1000, probability: 1, color: '#eab308' },
+];
+
+const INITIAL_REFER_CONFIG = {
+  noCommissionOnDeposit: true,
+  triggerOn: 'ticket_purchase',
+  levels: [
+    { level: 1, title: 'Level 1 (Direct Refer)', commissionPercent: 5, giveSpin: true, spinCount: 1 },
+    { level: 2, title: 'Level 2 (2nd Generation)', commissionPercent: 3, giveSpin: true, spinCount: 1 },
+    { level: 3, title: 'Level 3 (3rd Generation)', commissionPercent: 1, giveSpin: true, spinCount: 1 },
+  ]
+};
+
+const INITIAL_SALARY_MILESTONES = [
+  { id: 'sal1', title: 'Starter Leader', requiredActiveMembers: 5, requiredTeamDeposit: 5000, rewardAmount: 300, claimedCount: 42 },
+  { id: 'sal2', title: 'Bronze Manager', requiredActiveMembers: 15, requiredTeamDeposit: 20000, rewardAmount: 1200, claimedCount: 19 },
+  { id: 'sal3', title: 'Silver Director', requiredActiveMembers: 35, requiredTeamDeposit: 50000, rewardAmount: 3500, claimedCount: 8 },
+  { id: 'sal4', title: 'Gold Ambassador', requiredActiveMembers: 75, requiredTeamDeposit: 120000, rewardAmount: 10000, claimedCount: 3 },
+  { id: 'sal5', title: 'Royal Crown VIP', requiredActiveMembers: 150, requiredTeamDeposit: 300000, rewardAmount: 30000, claimedCount: 1 },
+];
+
+const INITIAL_DAILY_TARGETS = [
+  { id: 'dt1', title: 'ডেইলি ১ জন অ্যাক্টিভ রেফার', targetCount: 1, rewardCash: 50, rewardSpins: 1, active: true },
+  { id: 'dt2', title: 'ডেইলি ৩ জন অ্যাক্টিভ রেফার', targetCount: 3, rewardCash: 180, rewardSpins: 2, active: true },
+  { id: 'dt3', title: 'ডেইলি ৫ জন অ্যাক্টিভ রেফার', targetCount: 5, rewardCash: 350, rewardSpins: 3, active: true },
+  { id: 'dt4', title: 'ডেইলি ১০ জন অ্যাক্টিভ রেফার', targetCount: 10, rewardCash: 800, rewardSpins: 5, active: true },
+];
+
+// ==========================================
+// MAIN STANDALONE MOBILE-OPTIMIZED ADMIN PANEL
+// ==========================================
+
+export default function App() {
+  const [activeTab, setActiveTab] = useState('dashboard');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [toast, setToast] = useState(null);
+
+  // Core States
+  const [users, setUsers] = useState(INITIAL_USERS);
+  const [ticketPackages, setTicketPackages] = useState(INITIAL_TICKET_PACKAGES);
+  const [deposits, setDeposits] = useState(INITIAL_DEPOSITS);
+  const [withdrawals, setWithdrawals] = useState(INITIAL_WITHDRAWALS);
+  const [spinSegments, setSpinSegments] = useState(INITIAL_SPIN_SEGMENTS);
+  const [referConfig, setReferConfig] = useState(INITIAL_REFER_CONFIG);
+  const [salaryMilestones, setSalaryMilestones] = useState(INITIAL_SALARY_MILESTONES);
+  const [dailyTargets, setDailyTargets] = useState(INITIAL_DAILY_TARGETS);
+
+  // Platform Settings State
+  const [platformSettings, setPlatformSettings] = useState({
+    minWithdraw: 200,
+    withdrawMultiple: 100,
+    withdrawFeePercent: 8,
+    withdrawStartTime: '11:00 AM',
+    withdrawEndTime: '07:00 PM',
+    bkashAgent: '01700-112233',
+    nagadAgent: '01800-445566',
+    rocketAgent: '01900-778899',
+    telegramSupport: 'https://t.me/TixHubOfficialSupport',
+    maintenanceMode: false
+  });
+
+  // Search & Filter States
+  const [userSearch, setUserSearch] = useState('');
+  const [selectedUserModal, setSelectedUserModal] = useState(null);
+  const [userModalLevelTab, setUserModalLevelTab] = useState('level1');
+  const [balanceAdjustInput, setBalanceAdjustInput] = useState('');
+  const [spinAdjustInput, setSpinAdjustInput] = useState('');
+
+  // Ticket Package Modal / Filter States
+  const [selectedPackageBuyersModal, setSelectedPackageBuyersModal] = useState(null);
+  const [editingPackage, setEditingPackage] = useState(null);
+  const [newPackageForm, setNewPackageForm] = useState({ name: '', price: '', profitPercent: '', validityDays: 30 });
+  const [showAddPackageForm, setShowAddPackageForm] = useState(false);
+
+  // Deposit & Withdraw Filters
+  const [depositFilter, setDepositFilter] = useState('all');
+  const [withdrawFilter, setWithdrawFilter] = useState('all');
+
+  const showToast = (message, type = 'success') => {
+    setToast({ message, type });
+    setTimeout(() => setToast(null), 3200);
+  };
+
+  // ==========================================
+  // COMPUTED METRICS
+  // ==========================================
+  const dashboardStats = useMemo(() => {
+    const totalUsers = users.length;
+    const totalUserBalance = users.reduce((sum, u) => sum + u.balance, 0);
+    const totalApprovedDeposit = deposits.filter(d => d.status === 'approved').reduce((s, d) => s + d.amount, 0) + 21000;
+    const totalApprovedWithdraw = withdrawals.filter(w => w.status === 'approved').reduce((s, w) => s + w.amount, 0) + 10700;
+    const pendingDepositsCount = deposits.filter(d => d.status === 'pending').length;
+    const pendingWithdrawalsCount = withdrawals.filter(w => w.status === 'pending').length;
+    const totalActiveTickets = ticketPackages.reduce((s, t) => s + t.activeHolders, 0);
+    return {
+      totalUsers,
+      totalUserBalance,
+      totalApprovedDeposit,
+      totalApprovedWithdraw,
+      pendingDepositsCount,
+      pendingWithdrawalsCount,
+      totalActiveTickets
+    };
+  }, [users, deposits, withdrawals, ticketPackages]);
+
+  const totalSpinProbability = useMemo(() => {
+    return spinSegments.reduce((sum, seg) => sum + Number(seg.probability || 0), 0);
+  }, [spinSegments]);
+
+  const filteredUsers = useMemo(() => {
+    const q = userSearch.trim().toLowerCase();
+    if (!q) return users;
+    return users.filter(
+      u =>
+        u.name.toLowerCase().includes(q) ||
+        u.phone.includes(q) ||
+        u.id.toLowerCase().includes(q) ||
+        u.referCode.toLowerCase().includes(q)
+    );
+  }, [users, userSearch]);
+
+  // ==========================================
+  // HANDLERS
+  // ==========================================
+  const handleToggleUserStatus = (userId) => {
+    setUsers(prev =>
+      prev.map(u => {
+        if (u.id !== userId) return u;
+        const nextStatus = u.status === 'active' ? 'suspended' : 'active';
+        if (selectedUserModal?.id === userId) {
+          setSelectedUserModal({ ...u, status: nextStatus });
+        }
+        showToast(`${u.name}-এর অ্যাকাউন্ট ${nextStatus === 'active' ? 'Active' : 'Suspended'} করা হয়েছে`);
+        return { ...u, status: nextStatus };
+      })
+    );
+  };
+
+  const handleAdjustUserBalance = (userId, type) => {
+    const amt = Number(balanceAdjustInput);
+    if (!amt || amt <= 0) {
+      showToast('সঠিক টাকার পরিমাণ লিখুন', 'error');
+      return;
+    }
+    setUsers(prev =>
+      prev.map(u => {
+        if (u.id !== userId) return u;
+        const nextBal = type === 'add' ? u.balance + amt : Math.max(0, u.balance - amt);
+        const updated = { ...u, balance: nextBal };
+        if (selectedUserModal?.id === userId) setSelectedUserModal(updated);
+        return updated;
+      })
+    );
+    setBalanceAdjustInput('');
+    showToast(`ব্যালেন্স ${type === 'add' ? 'যোগ' : 'কর্তন'} করা হয়েছে (৳${amt})`);
+  };
+
+  const handleAdjustUserSpins = (userId, type) => {
+    const cnt = Number(spinAdjustInput);
+    if (!cnt || cnt <= 0) {
+      showToast('সঠিক স্পিন সংখ্যা লিখুন', 'error');
+      return;
+    }
+    setUsers(prev =>
+      prev.map(u => {
+        if (u.id !== userId) return u;
+        const nextSpins = type === 'add' ? u.spinsAvailable + cnt : Math.max(0, u.spinsAvailable - cnt);
+        const updated = { ...u, spinsAvailable: nextSpins };
+        if (selectedUserModal?.id === userId) setSelectedUserModal(updated);
+        return updated;
+      })
+    );
+    setSpinAdjustInput('');
+    showToast(`ইউজার স্পিন ${type === 'add' ? 'যোগ' : 'কমানো'} হয়েছে (${cnt} টি)`);
+  };
+
+  const handleSaveEditedPackage = () => {
+    if (!editingPackage) return;
+    const price = Number(editingPackage.price);
+    const profitPercent = Number(editingPackage.profitPercent);
+    const dailyIncome = Math.round((price * profitPercent) / 100);
+    setTicketPackages(prev =>
+      prev.map(pkg =>
+        pkg.id === editingPackage.id
+          ? { ...editingPackage, price, profitPercent, dailyIncome, validityDays: Number(editingPackage.validityDays) }
+          : pkg
+      )
+    );
+    setEditingPackage(null);
+    showToast(`${editingPackage.name} প্যাকেজ আপডেট হয়েছে`);
+  };
+
+  const handleCreateNewPackage = (e) => {
+    e.preventDefault();
+    const price = Number(newPackageForm.price);
+    const profitPercent = Number(newPackageForm.profitPercent);
+    if (!newPackageForm.name || price <= 0 || profitPercent <= 0) {
+      showToast('টিকিটের নাম, মূল্য ও প্রফিট % সঠিকভাবে দিন', 'error');
+      return;
+    }
+    const created = {
+      id: `t-${Date.now()}`,
+      name: newPackageForm.name,
+      price,
+      profitPercent,
+      dailyIncome: Math.round((price * profitPercent) / 100),
+      validityDays: Number(newPackageForm.validityDays) || 30,
+      status: 'active',
+      totalSold: 0,
+      activeHolders: 0
+    };
+    setTicketPackages(prev => [...prev, created]);
+    setNewPackageForm({ name: '', price: '', profitPercent: '', validityDays: 30 });
+    setShowAddPackageForm(false);
+    showToast(`নতুন টিকিট "${created.name}" যুক্ত হয়েছে`);
+  };
+
+  const handleTogglePackageStatus = (pkgId) => {
+    setTicketPackages(prev =>
+      prev.map(p => (p.id === pkgId ? { ...p, status: p.status === 'active' ? 'disabled' : 'active' } : p))
+    );
+    showToast('টিকিট স্ট্যাটাস পরিবর্তন হয়েছে');
+  };
+
+  const handleDepositAction = (depId, action) => {
+    const target = deposits.find(d => d.id === depId);
+    if (!target || target.status !== 'pending') return;
+
+    setDeposits(prev => prev.map(d => (d.id === depId ? { ...d, status: action } : d)));
+    if (action === 'approved') {
+      setUsers(prev =>
+        prev.map(u =>
+          u.id === target.userId
+            ? { ...u, balance: u.balance + target.amount, totalDeposit: u.totalDeposit + target.amount }
+            : u
+        )
+      );
+      showToast(`ডিপোজিট ${depId} অ্যাপ্রুভ হয়েছে (টিকিট কিনলে রেফার কমিশন যুক্ত হবে)`);
+    } else {
+      showToast(`ডিপোজিট ${depId} রিজেক্ট করা হয়েছে`, 'error');
+    }
+  };
+
+  const handleWithdrawAction = (wthId, action) => {
+    const target = withdrawals.find(w => w.id === wthId);
+    if (!target || target.status !== 'pending') return;
+
+    setWithdrawals(prev => prev.map(w => (w.id === wthId ? { ...w, status: action } : w)));
+    if (action === 'approved') {
+      setUsers(prev =>
+        prev.map(u =>
+          u.id === target.userId
+            ? { ...u, totalWithdraw: u.totalWithdraw + target.amount }
+            : u
+        )
+      );
+      showToast(`উইথড্র ${wthId} অ্যাপ্রুভ হয়েছে (নেট পেমেন্ট: ৳${target.netPayable})`);
+    } else {
+      setUsers(prev =>
+        prev.map(u =>
+          u.id === target.userId
+            ? { ...u, balance: u.balance + target.amount + target.feeAmount }
+            : u
+        )
+      );
+      showToast(`উইথড্র ${wthId} রিজেক্ট ও ব্যালেন্স ফেরত দেওয়া হয়েছে`, 'error');
+    }
+  };
+
+  const handleUpdateSpinSegment = (id, field, value) => {
+    setSpinSegments(prev =>
+      prev.map(seg => (seg.id === id ? { ...seg, [field]: field === 'label' ? value : Number(value) } : seg))
+    );
+  };
+
+  const handleUpdateReferLevel = (levelNum, field, value) => {
+    setReferConfig(prev => ({
+      ...prev,
+      levels: prev.levels.map(lvl =>
+        lvl.level === levelNum ? { ...lvl, [field]: value } : lvl
+      )
+    }));
+  };
+
+  const handleUpdateSalaryMilestone = (id, field, value) => {
+    setSalaryMilestones(prev =>
+      prev.map(m => (m.id === id ? { ...m, [field]: field === 'title' ? value : Number(value) } : m))
+    );
+  };
+
+  const handleUpdateDailyTarget = (id, field, value) => {
+    setDailyTargets(prev =>
+      prev.map(t => (t.id === id ? { ...t, [field]: field === 'title' || field === 'active' ? value : Number(value) } : t))
+    );
+  };
+
+  const NAV_ITEMS = [
+    { id: 'dashboard', shortLabel: 'ড্যাশবোর্ড', label: 'ড্যাশবোর্ড ওভারভিউ', icon: LayoutDashboard },
+    { id: 'users', shortLabel: 'ইউজার', label: 'ইউজার ম্যানেজমেন্ট', icon: Users, badge: users.length },
+    { id: 'tickets', shortLabel: 'টিকিট', label: 'টিকিট প্যাকেজ ও হোল্ডার', icon: Ticket, badge: ticketPackages.length },
+    { id: 'deposits', shortLabel: 'ডিপোজিট', label: 'ডিপোজিট ম্যানেজমেন্ট', icon: ArrowDownCircle, badge: dashboardStats.pendingDepositsCount, badgeColor: 'bg-amber-500 text-slate-950' },
+    { id: 'withdrawals', shortLabel: 'উইথড্র', label: 'উইথড্র ম্যানেজমেন্ট', icon: ArrowUpCircle, badge: dashboardStats.pendingWithdrawalsCount, badgeColor: 'bg-rose-500 text-white' },
+    { id: 'spin', shortLabel: 'স্পিন %', label: 'স্পিন হুইল ও চান্স %', icon: Disc },
+    { id: 'refer', shortLabel: 'রেফার %', label: 'রেফার কমিশন ও স্পিন সেটিং', icon: Share2 },
+    { id: 'salary', shortLabel: 'স্যালারি', label: 'টিম স্যালারি ও ডেইলি টার্গেট', icon: Award },
+    { id: 'settings', shortLabel: 'সেটিংস', label: 'সিস্টেম ও পেমেন্ট সেটিংস', icon: Settings },
+  ];
+
+  const handleSelectTab = (tabId) => {
+    setActiveTab(tabId);
+    setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <div className="min-h-screen bg-[#070B14] text-slate-100 font-sans flex flex-col lg:flex-row">
+      {/* TOAST NOTIFICATION */}
+      {toast && (
+        <div className="fixed top-16 left-3 right-3 sm:left-auto sm:right-4 z-50 sm:max-w-sm">
+          <div
+            className={`px-4 py-3 rounded-2xl shadow-2xl border flex items-center gap-2.5 text-xs sm:text-sm font-medium ${
+              toast.type === 'error'
+                ? 'bg-rose-950/95 border-rose-500/60 text-rose-200'
+                : 'bg-emerald-950/95 border-emerald-500/60 text-emerald-200'
+            }`}
+          >
+            {toast.type === 'error' ? <AlertTriangle className="w-4 h-4 text-rose-400 shrink-0" /> : <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />}
+            <span>{toast.message}</span>
+          </div>
+        </div>
+      )}
+
+      {/* ============================================================== */}
+      {/* MOBILE STICKY HEADER & QUICK HORIZONTAL PILL BAR (< lg)        */}
+      {/* ============================================================== */}
+      <header className="lg:hidden sticky top-0 z-30 bg-[#0B1120]/95 backdrop-blur-md border-b border-slate-800">
+        <div className="px-3.5 py-2.5 flex items-center justify-between">
+          <div className="flex items-center gap-2.5">
+            <button
+              onClick={() => setMobileMenuOpen(true)}
+              className="w-9 h-9 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-center text-amber-400 active:scale-95"
+              aria-label="Menu"
+            >
+              <Menu className="w-5 h-5" />
+            </button>
+            <div className="flex items-center gap-2">
+              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 font-black text-sm">
+                TH
+              </div>
+              <div>
+                <div className="flex items-center gap-1.5">
+                  <span className="font-extrabold text-sm text-white">TixHub</span>
+                  <span className="text-[9px] font-bold uppercase px-1.5 py-0.2 rounded bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                    Admin
+                  </span>
+                </div>
+                <p className="text-[10px] text-slate-400 leading-none mt-0.5">মোবাইল কন্ট্রোল প্যানেল</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            <button
+              onClick={() => handleSelectTab('deposits')}
+              className="px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-400 text-[11px] font-bold"
+            >
+              Dep ({dashboardStats.pendingDepositsCount})
+            </button>
+            <button
+              onClick={() => handleSelectTab('withdrawals')}
+              className="px-2 py-1 rounded-lg bg-rose-500/15 border border-rose-500/30 text-rose-400 text-[11px] font-bold"
+            >
+              Wth ({dashboardStats.pendingWithdrawalsCount})
+            </button>
+          </div>
+        </div>
+
+        {/* One-Thumb Horizontal Scrollable Tabs for Mobile */}
+        <div className="px-3 pb-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          {NAV_ITEMS.map(item => {
+            const Icon = item.icon;
+            const isActive = activeTab === item.id;
+            return (
+              <button
+                key={item.id}
+                onClick={() => handleSelectTab(item.id)}
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap shrink-0 transition active:scale-95 ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
+                    : 'bg-slate-900 text-slate-300 border border-slate-800'
+                }`}
+              >
+                <Icon className="w-3.5 h-3.5" />
+                <span>{item.shortLabel}</span>
+                {item.badge !== undefined && item.badge > 0 && (
+                  <span
+                    className={`text-[10px] font-extrabold px-1.5 py-0.2 rounded-full ${
+                      isActive ? 'bg-slate-950 text-amber-400' : item.badgeColor || 'bg-slate-800 text-slate-300'
+                    }`}
+                  >
+                    {item.badge}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </header>
+
+      {/* MOBILE DRAWER MENU */}
+      {mobileMenuOpen && (
+        <div className="fixed inset-0 z-50 lg:hidden flex">
+          <div className="fixed inset-0 bg-black/75 backdrop-blur-sm" onClick={() => setMobileMenuOpen(false)} />
+          <div className="relative w-72 max-w-[82vw] bg-[#0B1120] border-r border-slate-800 h-full flex flex-col p-4 z-10 overflow-y-auto">
+            <div className="flex items-center justify-between pb-4 border-b border-slate-800">
+              <div className="flex items-center gap-2.5">
+                <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 font-black">
+                  TH
+                </div>
+                <div>
+                  <h2 className="font-extrabold text-white text-base">TixHub Admin</h2>
+                  <p className="text-[11px] text-emerald-400">● Super Admin Access</p>
+                </div>
+              </div>
+              <button
+                onClick={() => setMobileMenuOpen(false)}
+                className="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-slate-300"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <nav className="py-3 space-y-1 flex-1">
+              {NAV_ITEMS.map(item => {
+                const Icon = item.icon;
+                const isActive = activeTab === item.id;
+                return (
+                  <button
+                    key={item.id}
+                    onClick={() => handleSelectTab(item.id)}
+                    className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-semibold transition ${
+                      isActive
+                        ? 'bg-amber-500/20 text-amber-400 border border-amber-500/30'
+                        : 'text-slate-300 hover:bg-slate-800/60'
+                    }`}
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <Icon className="w-4 h-4" />
+                      <span>{item.label}</span>
+                    </div>
+                    {item.badge !== undefined && item.badge > 0 && (
+                      <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${item.badgeColor || 'bg-slate-800 text-slate-300'}`}>
+                        {item.badge}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </nav>
+          </div>
+        </div>
+      )}
+
+      {/* ============================================================== */}
+      {/* DESKTOP SIDEBAR NAVIGATION (lg+)                               */}
+      {/* ============================================================== */}
+      <aside className="hidden lg:flex w-72 bg-[#0B1120] border-r border-slate-800/80 flex-col shrink-0">
+        <div className="p-5 border-b border-slate-800/80 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20 text-slate-950 font-black text-xl">
+              TH
+            </div>
+            <div>
+              <div className="flex items-center gap-2">
+                <h1 className="font-extrabold text-lg tracking-tight text-white">TixHub</h1>
+                <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                  Admin
+                </span>
+              </div>
+              <p className="text-xs text-slate-400">মাস্টার কন্ট্রোল প্যানেল</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-1.5 text-xs text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+            Live
+          </div>
+        </div>
+
+        <nav className="p-3 flex flex-col gap-1.5">
+          {NAV_ITEMS.map(item => {
+            const Icon = item.icon;
+            const isActive = activeTab === item.id;
+            return (
+              <button
+                key={item.id}
+                onClick={() => handleSelectTab(item.id)}
+                className={`flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all ${
+                  isActive
+                    ? 'bg-gradient-to-r from-amber-500/20 to-amber-500/5 text-amber-400 border border-amber-500/30 shadow-sm'
+                    : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50 border border-transparent'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <Icon className={`w-4 h-4 ${isActive ? 'text-amber-400' : 'text-slate-400'}`} />
+                  <span>{item.label}</span>
+                </div>
+                {item.badge !== undefined && item.badge > 0 && (
+                  <span className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${item.badgeColor || 'bg-slate-800 text-slate-300'}`}>
+                    {item.badge}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </nav>
+
+        <div className="mt-auto p-4 border-t border-slate-800/80">
+          <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 flex items-center justify-between">
+            <div className="flex items-center gap-2.5">
+              <div className="w-8 h-8 rounded-lg bg-indigo-500/20 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
+                <ShieldCheck className="w-4 h-4" />
+              </div>
+              <div>
+                <p className="text-xs font-semibold text-white">Super Admin</p>
+                <p className="text-[11px] text-slate-400">Full Access Granted</p>
+              </div>
+            </div>
+            <span className="text-[11px] text-emerald-400 font-medium">v2.5</span>
+          </div>
+        </div>
+      </aside>
+
+      {/* ============================================================== */}
+      {/* MAIN CONTENT BODY (RESPONSIVE MOBILE & DESKTOP)                */}
+      {/* ============================================================== */}
+      <main className="flex-1 p-3.5 sm:p-5 lg:p-8 overflow-y-auto max-w-7xl mx-auto w-full pb-20 lg:pb-8">
+        {/* ==================== TAB 1: DASHBOARD ==================== */}
+        {activeTab === 'dashboard' && (
+          <div className="space-y-4 sm:space-y-6">
+            <div>
+              <h2 className="text-lg sm:text-2xl font-bold text-white">ড্যাশবোর্ড ওভারভিউ</h2>
+              <p className="text-xs sm:text-sm text-slate-400 mt-0.5">সকল ইউজার, টিকিট বিক্রয়, ডিপোজিট, উইথড্র ও কমিশনের লাইভ রিপোর্ট</p>
+            </div>
+
+            {/* 2-Column Mobile KPI Grid */}
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-3.5 sm:p-5">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] sm:text-xs font-medium text-slate-400">মোট ইউজার</span>
+                  <div className="w-7 h-7 sm:w-9 sm:h-9 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center">
+                    <Users className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                  </div>
+                </div>
+                <p className="text-lg sm:text-2xl font-extrabold text-white mt-2">{dashboardStats.totalUsers} জন</p>
+                <p className="text-[10px] sm:text-xs text-emerald-400 mt-0.5">অ্যাক্টিভ টিকিট: {dashboardStats.totalActiveTickets}</p>
+              </div>
+
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-3.5 sm:p-5">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] sm:text-xs font-medium text-slate-400">মোট ডিপোজিট</span>
+                  <div className="w-7 h-7 sm:w-9 sm:h-9 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center">
+                    <ArrowDownCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                  </div>
+                </div>
+                <p className="text-lg sm:text-2xl font-extrabold text-emerald-400 mt-2">৳{dashboardStats.totalApprovedDeposit.toLocaleString()}</p>
+                <p className="text-[10px] sm:text-xs text-amber-400 mt-0.5">পেন্ডিং: {dashboardStats.pendingDepositsCount} টি</p>
+              </div>
+
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-3.5 sm:p-5">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] sm:text-xs font-medium text-slate-400">মোট উইথড্র</span>
+                  <div className="w-7 h-7 sm:w-9 sm:h-9 rounded-xl bg-rose-500/15 text-rose-400 flex items-center justify-center">
+                    <ArrowUpCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                  </div>
+                </div>
+                <p className="text-lg sm:text-2xl font-extrabold text-rose-400 mt-2">৳{dashboardStats.totalApprovedWithdraw.toLocaleString()}</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 mt-0.5">{platformSettings.withdrawFeePercent}% ফি: ৳{Math.round(dashboardStats.totalApprovedWithdraw * (platformSettings.withdrawFeePercent / 100)).toLocaleString()}</p>
+              </div>
+
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-3.5 sm:p-5">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] sm:text-xs font-medium text-slate-400">ইউজার ব্যালেন্স</span>
+                  <div className="w-7 h-7 sm:w-9 sm:h-9 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center">
+                    <Wallet className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                  </div>
+                </div>
+                <p className="text-lg sm:text-2xl font-extrabold text-amber-400 mt-2">৳{dashboardStats.totalUserBalance.toLocaleString()}</p>
+                <p className="text-[10px] sm:text-xs text-slate-400 mt-0.5">সকল ওয়ালেটে জমা</p>
+              </div>
+            </div>
+
+            {/* Recent Pending Lists */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
+              {/* Deposits */}
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 sm:p-5">
+                <div className="flex items-center justify-between mb-3">
+                  <h3 className="font-bold text-sm sm:text-base text-white flex items-center gap-2">
+                    <ArrowDownCircle className="w-4 h-4 text-emerald-400" />
+                    সাম্প্রতিক ডিপোজিট
+                  </h3>
+                  <button onClick={() => handleSelectTab('deposits')} className="text-xs text-amber-400 font-semibold">
+                    সব দেখুন →
+                  </button>
+                </div>
+                <div className="space-y-2.5">
+                  {deposits.slice(0, 3).map(dep => (
+                    <div key={dep.id} className="bg-slate-900/90 border border-slate-800 rounded-xl p-3 flex items-center justify-between gap-2.5">
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1.5">
+                          <span className="font-bold text-xs sm:text-sm text-white truncate">{dep.userName}</span>
+                          <span className="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 shrink-0">{dep.method}</span>
+                        </div>
+                        <p className="text-[11px] text-slate-400 mt-0.5 truncate">
+                          TrxID: <span className="text-amber-300 font-mono">{dep.trxId}</span> • {dep.senderNumber}
+                        </p>
+                      </div>
+                      <div className="text-right shrink-0">
+                        <p className="font-extrabold text-sm text-emerald-400">৳{dep.amount}</p>
+                        {dep.status === 'pending' ? (
+                          <div className="flex items-center gap-1 mt-1">
+                            <button
+                              onClick={() => handleDepositAction(dep.id, 'approved')}
+                              className="px-2 py-1 rounded-lg bg-emerald-500 text-slate-950 font-bold text-[11px]"
+                            >
+                              Approve
+                            </button>
+                            <button
+                              onClick={() => handleDepositAction(dep.id, 'rejected')}
+                              className="px-2 py-1 rounded-lg bg-rose-500/20 text-rose-400 font-semibold text-[11px]"
+                            >
+                              Reject
+                            </button>
+                          </div>
+                        ) : (
+                          <span className={`text-[11px] font-semibold ${dep.status === 'approved' ? 'text-emerald-400' : 'text-rose-400'}`}>
+                            {dep.status === 'approved' ? '✓ Approved' : '✕ Rejected'}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Withdrawals */}
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 sm:p-5">
+                <div className="flex items-center justify-between mb-3">
+                  <h3 className="font-bold text-sm sm:text-base text-white flex items-center gap-2">
+                    <ArrowUpCircle className="w-4 h-4 text-rose-400" />
+                    সাম্প্রতিক উইথড্র ({platformSettings.withdrawFeePercent}% ফি)
+                  </h3>
+                  <button onClick={() => handleSelectTab('withdrawals')} className="text-xs text-amber-400 font-semibold">
+                    সব দেখুন →
+                  </button>
+                </div>
+                <div className="space-y-2.5">
+                  {withdrawals.slice(0, 3).map(wth => (
+                    <div key={wth.id} className="bg-slate-900/90 border border-slate-800 rounded-xl p-3 flex items-center justify-between gap-2.5">
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1.5">
+                          <span className="font-bold text-xs sm:text-sm text-white truncate">{wth.userName}</span>
+                          <span className="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 shrink-0">{wth.method}</span>
+                        </div>
+                        <p className="text-[11px] text-slate-400 mt-0.5">
+                          ৳{wth.amount} - ফি ৳{wth.feeAmount} = <span className="text-emerald-400 font-bold">৳{wth.netPayable}</span>
+                        </p>
+                      </div>
+                      <div className="text-right shrink-0">
+                        {wth.status === 'pending' ? (
+                          <div className="flex items-center gap-1">
+                            <button
+                              onClick={() => handleWithdrawAction(wth.id, 'approved')}
+                              className="px-2 py-1 rounded-lg bg-emerald-500 text-slate-950 font-bold text-[11px]"
+                            >
+                              Pay
+                            </button>
+                            <button
+                              onClick={() => handleWithdrawAction(wth.id, 'rejected')}
+                              className="px-2 py-1 rounded-lg bg-rose-500/20 text-rose-400 font-semibold text-[11px]"
+                            >
+                              Reject
+                            </button>
+                          </div>
+                        ) : (
+                          <span className={`text-[11px] font-semibold ${wth.status === 'approved' ? 'text-emerald-400' : 'text-rose-400'}`}>
+                            {wth.status === 'approved' ? '✓ Paid' : '✕ Rejected'}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* ==================== TAB 2: USER MANAGEMENT ==================== */}
+        {activeTab === 'users' && (
+          <div className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-bold text-white">ইউজার ম্যানেজমেন্ট</h2>
+                <p className="text-xs text-slate-400">প্রতিটি ইউজারের টিকিট, ব্যালেন্স ও Level 1-3 টিম রিপোর্ট দেখুন</p>
+              </div>
+              <div className="relative w-full sm:w-80">
+                <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                <input
+                  type="text"
+                  value={userSearch}
+                  onChange={e => setUserSearch(e.target.value)}
+                  placeholder="নাম, মোবাইল, ID বা রেফার কোড..."
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl bg-[#0F172A] border border-slate-700 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-500"
+                />
+              </div>
+            </div>
+
+            {/* Mobile-Friendly Card List */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {filteredUsers.map(user => {
+                const totalTeamActive =
+                  user.referStats.level1.activeMembers +
+                  user.referStats.level2.activeMembers +
+                  user.referStats.level3.activeMembers;
+                const totalTeamDeposit =
+                  user.referStats.level1.totalDeposit +
+                  user.referStats.level2.totalDeposit +
+                  user.referStats.level3.totalDeposit;
+
+                return (
+                  <div key={user.id} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-3">
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <div className="flex items-center gap-2">
+                          <h3 className="font-bold text-sm sm:text-base text-white">{user.name}</h3>
+                          <span
+                            className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                              user.status === 'active'
+                                ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30'
+                                : 'bg-rose-500/15 text-rose-400 border border-rose-500/30'
+                            }`}
+                          >
+                            {user.status === 'active' ? 'Active' : 'Suspended'}
+                          </span>
+                        </div>
+                        <p className="text-xs text-slate-400 mt-0.5">
+                          {user.phone} • <span className="text-amber-400 font-mono">{user.referCode}</span>
+                        </p>
+                      </div>
+                      <div className="text-right">
+                        <p className="text-base font-black text-amber-400">৳{user.balance.toLocaleString()}</p>
+                        <p className="text-[11px] text-indigo-300">স্পিন: {user.spinsAvailable} টি</p>
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-3 gap-2 bg-slate-900/80 border border-slate-800/80 rounded-xl p-2.5 text-center text-[11px]">
+                      <div>
+                        <span className="text-slate-400 block">কেনা টিকিট</span>
+                        <strong className="text-white">{user.ticketsOwned.length} টি</strong>
+                      </div>
+                      <div>
+                        <span className="text-slate-400 block">ডিপোজিট / উইথড্র</span>
+                        <strong className="text-emerald-400">৳{user.totalDeposit}</strong> / <strong className="text-rose-400">৳{user.totalWithdraw}</strong>
+                      </div>
+                      <div>
+                        <span className="text-slate-400 block">টিম অ্যাক্টিভ</span>
+                        <strong className="text-amber-300">{totalTeamActive} জন (৳{totalTeamDeposit.toLocaleString()})</strong>
+                      </div>
+                    </div>
+
+                    <button
+                      onClick={() => {
+                        setSelectedUserModal(user);
+                        setUserModalLevelTab('level1');
+                      }}
+                      className="w-full py-2.5 rounded-xl bg-amber-500 text-slate-950 font-bold text-xs flex items-center justify-center gap-1.5 active:scale-[0.98] transition"
+                    >
+                      <Eye className="w-3.5 h-3.5" />
+                      সম্পূর্ণ ডিটেইলস ও টিম রিপোর্ট দেখুন
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* ==================== TAB 3: TICKET PACKAGES ==================== */}
+        {activeTab === 'tickets' && (
+          <div className="space-y-4">
+            <div className="flex items-center justify-between gap-3">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-bold text-white">টিকিট প্যাকেজ ম্যানেজমেন্ট</h2>
+                <p className="text-xs text-slate-400">মূল্য, প্রফিট % ও প্যাকেজ ইউজার নিয়ন্ত্রণ করুন</p>
+              </div>
+              <button
+                onClick={() => setShowAddPackageForm(!showAddPackageForm)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500 text-slate-950 font-bold text-xs shrink-0"
+              >
+                <Plus className="w-4 h-4" />
+                নতুন টিকিট
+              </button>
+            </div>
+
+            {showAddPackageForm && (
+              <form onSubmit={handleCreateNewPackage} className="bg-[#0F172A] border border-amber-500/40 rounded-2xl p-4 space-y-3">
+                <h3 className="font-bold text-amber-400 text-xs">নতুন টিকিট প্যাকেজ তৈরি করুন</h3>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">টিকিটের নাম</label>
+                    <input
+                      type="text"
+                      placeholder="Platinum Tix"
+                      value={newPackageForm.name}
+                      onChange={e => setNewPackageForm({ ...newPackageForm, name: e.target.value })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">টিকিট মূল্য (৳)</label>
+                    <input
+                      type="number"
+                      placeholder="3000"
+                      value={newPackageForm.price}
+                      onChange={e => setNewPackageForm({ ...newPackageForm, price: e.target.value })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">দৈনিক প্রফিট (%)</label>
+                    <input
+                      type="number"
+                      placeholder="6"
+                      value={newPackageForm.profitPercent}
+                      onChange={e => setNewPackageForm({ ...newPackageForm, profitPercent: e.target.value })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">মেয়াদ (দিন)</label>
+                    <input
+                      type="number"
+                      value={newPackageForm.validityDays}
+                      onChange={e => setNewPackageForm({ ...newPackageForm, validityDays: e.target.value })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white"
+                    />
+                  </div>
+                </div>
+                <div className="flex justify-end gap-2">
+                  <button type="button" onClick={() => setShowAddPackageForm(false)} className="px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs">
+                    বাতিল
+                  </button>
+                  <button type="submit" className="px-4 py-1.5 rounded-xl bg-emerald-500 text-slate-950 text-xs font-bold">
+                    সেভ করুন
+                  </button>
+                </div>
+              </form>
+            )}
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              {ticketPackages.map(pkg => {
+                const isEditing = editingPackage?.id === pkg.id;
+                return (
+                  <div
+                    key={pkg.id}
+                    className={`bg-[#0F172A] border rounded-2xl p-4 flex flex-col justify-between ${
+                      pkg.status === 'active' ? 'border-slate-800' : 'border-rose-500/30 opacity-75'
+                    }`}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-2">
+                        <span className="text-[11px] font-bold px-2 py-0.5 rounded-lg bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                          {pkg.profitPercent}% Daily
+                        </span>
+                        <button
+                          onClick={() => handleTogglePackageStatus(pkg.id)}
+                          className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                            pkg.status === 'active' ? 'bg-emerald-500/15 text-emerald-400' : 'bg-rose-500/20 text-rose-400'
+                          }`}
+                        >
+                          {pkg.status === 'active' ? 'Active' : 'Disabled'}
+                        </button>
+                      </div>
+
+                      {isEditing ? (
+                        <div className="space-y-2 my-2">
+                          <input
+                            type="text"
+                            value={editingPackage.name}
+                            onChange={e => setEditingPackage({ ...editingPackage, name: e.target.value })}
+                            className="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-white"
+                          />
+                          <div className="grid grid-cols-2 gap-2">
+                            <div>
+                              <label className="text-[10px] text-slate-400">মূল্য (৳)</label>
+                              <input
+                                type="number"
+                                value={editingPackage.price}
+                                onChange={e => setEditingPackage({ ...editingPackage, price: e.target.value })}
+                                className="w-full px-2 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-white"
+                              />
+                            </div>
+                            <div>
+                              <label className="text-[10px] text-slate-400">প্রফিট %</label>
+                              <input
+                                type="number"
+                                value={editingPackage.profitPercent}
+                                onChange={e => setEditingPackage({ ...editingPackage, profitPercent: e.target.value })}
+                                className="w-full px-2 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-white"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      ) : (
+                        <>
+                          <h3 className="text-base font-extrabold text-white">{pkg.name}</h3>
+                          <p className="text-xl font-black text-amber-400 mt-0.5">৳{pkg.price.toLocaleString()}</p>
+                          <div className="mt-2.5 space-y-1 text-xs text-slate-400 border-t border-slate-800/80 pt-2.5">
+                            <div className="flex justify-between">
+                              <span>দৈনিক আয়:</span>
+                              <span className="text-emerald-400 font-bold">৳{pkg.dailyIncome}/দিন</span>
+                            </div>
+                            <div className="flex justify-between">
+                              <span>মেয়াদ:</span>
+                              <span className="text-white font-semibold">{pkg.validityDays} দিন</span>
+                            </div>
+                            <div className="flex justify-between">
+                              <span>বিক্রি / অ্যাক্টিভ:</span>
+                              <span className="text-indigo-300 font-semibold">{pkg.totalSold} / {pkg.activeHolders} জন</span>
+                            </div>
+                          </div>
+                        </>
+                      )}
+                    </div>
+
+                    <div className="mt-3.5 pt-2.5 border-t border-slate-800/80 flex items-center gap-2">
+                      {isEditing ? (
+                        <>
+                          <button onClick={handleSaveEditedPackage} className="flex-1 py-1.5 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs">
+                            Save
+                          </button>
+                          <button onClick={() => setEditingPackage(null)} className="px-3 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs">
+                            Cancel
+                          </button>
+                        </>
+                      ) : (
+                        <>
+                          <button
+                            onClick={() => setEditingPackage(pkg)}
+                            className="px-3 py-1.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-semibold flex items-center gap-1"
+                          >
+                            <Edit3 className="w-3 h-3" />
+                            Edit
+                          </button>
+                          <button
+                            onClick={() => setSelectedPackageBuyersModal(pkg)}
+                            className="flex-1 py-1.5 rounded-xl bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-xs font-bold flex items-center justify-center gap-1"
+                          >
+                            <Users className="w-3 h-3" />
+                            ইউজার ({pkg.activeHolders})
+                          </button>
+                        </>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* ==================== TAB 4: DEPOSITS ==================== */}
+        {activeTab === 'deposits' && (
+          <div className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-bold text-white">ডিপোজিট ম্যানেজমেন্ট</h2>
+                <p className="text-xs text-slate-400">সেন্ডার নম্বর ও TrxID যাচাই করে অ্যাপ্রুভ করুন</p>
+              </div>
+              <div className="flex items-center gap-1 bg-[#0F172A] p-1 rounded-xl border border-slate-800 self-start">
+                {['all', 'pending', 'approved', 'rejected'].map(f => (
+                  <button
+                    key={f}
+                    onClick={() => setDepositFilter(f)}
+                    className={`px-2.5 py-1 rounded-lg text-xs font-semibold capitalize ${
+                      depositFilter === f ? 'bg-amber-500 text-slate-950 font-bold' : 'text-slate-400'
+                    }`}
+                  >
+                    {f}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {deposits
+                .filter(d => depositFilter === 'all' || d.status === depositFilter)
+                .map(dep => (
+                  <div key={dep.id} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-2.5">
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-xs font-bold text-slate-400">{dep.id} • {dep.time}</span>
+                      <span
+                        className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
+                          dep.status === 'approved'
+                            ? 'bg-emerald-500/15 text-emerald-400'
+                            : dep.status === 'rejected'
+                            ? 'bg-rose-500/15 text-rose-400'
+                            : 'bg-amber-500/15 text-amber-400'
+                        }`}
+                      >
+                        {dep.status}
+                      </span>
+                    </div>
+
+                    <div className="flex items-center justify-between">
+                      <div>
+                        <p className="font-bold text-sm text-white">{dep.userName} <span className="text-xs text-slate-400">({dep.userId})</span></p>
+                        <p className="text-xs text-slate-300 mt-0.5">
+                          <span className="px-1.5 py-0.5 rounded bg-pink-500/15 text-pink-400 font-bold mr-1.5">{dep.method}</span>
+                          <span className="font-mono">{dep.senderNumber}</span>
+                        </p>
+                      </div>
+                      <p className="text-lg font-black text-emerald-400">৳{dep.amount.toLocaleString()}</p>
+                    </div>
+
+                    <div className="bg-slate-900 rounded-xl px-3 py-2 flex items-center justify-between text-xs">
+                      <span className="text-slate-400">Transaction ID:</span>
+                      <span className="font-mono font-bold text-amber-300">{dep.trxId}</span>
+                    </div>
+
+                    {dep.status === 'pending' && (
+                      <div className="grid grid-cols-2 gap-2 pt-1">
+                        <button
+                          onClick={() => handleDepositAction(dep.id, 'approved')}
+                          className="py-2 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs"
+                        >
+                          ✓ Approve Deposit
+                        </button>
+                        <button
+                          onClick={() => handleDepositAction(dep.id, 'rejected')}
+                          className="py-2 rounded-xl bg-rose-500/20 text-rose-400 font-bold text-xs"
+                        >
+                          ✕ Reject
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                ))}
+            </div>
+          </div>
+        )}
+
+        {/* ==================== TAB 5: WITHDRAWALS ==================== */}
+        {activeTab === 'withdrawals' && (
+          <div className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-bold text-white">উইথড্র ম্যানেজমেন্ট ({platformSettings.withdrawFeePercent}% ফি)</h2>
+                <p className="text-xs text-slate-400">সময়: {platformSettings.withdrawStartTime} – {platformSettings.withdrawEndTime} • সর্বনিম্ন ৳{platformSettings.minWithdraw}</p>
+              </div>
+              <div className="flex items-center gap-1 bg-[#0F172A] p-1 rounded-xl border border-slate-800 self-start">
+                {['all', 'pending', 'approved', 'rejected'].map(f => (
+                  <button
+                    key={f}
+                    onClick={() => setWithdrawFilter(f)}
+                    className={`px-2.5 py-1 rounded-lg text-xs font-semibold capitalize ${
+                      withdrawFilter === f ? 'bg-amber-500 text-slate-950 font-bold' : 'text-slate-400'
+                    }`}
+                  >
+                    {f}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {withdrawals
+                .filter(w => withdrawFilter === 'all' || w.status === withdrawFilter)
+                .map(wth => (
+                  <div key={wth.id} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-2.5">
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-xs font-bold text-slate-400">{wth.id} • {wth.time}</span>
+                      <span
+                        className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
+                          wth.status === 'approved'
+                            ? 'bg-emerald-500/15 text-emerald-400'
+                            : wth.status === 'rejected'
+                            ? 'bg-rose-500/15 text-rose-400'
+                            : 'bg-amber-500/15 text-amber-400'
+                        }`}
+                      >
+                        {wth.status}
+                      </span>
+                    </div>
+
+                    <div>
+                      <p className="font-bold text-sm text-white">{wth.userName} <span className="text-xs text-slate-400">({wth.userId})</span></p>
+                      <p className="text-xs text-slate-300 mt-0.5">
+                        <span className="px-1.5 py-0.5 rounded bg-orange-500/15 text-orange-400 font-bold mr-1.5">{wth.method}</span>
+                        <span className="font-mono">{wth.accountNumber}</span>
+                      </p>
+                    </div>
+
+                    <div className="grid grid-cols-3 gap-2 bg-slate-900 rounded-xl p-2.5 text-center text-xs">
+                      <div>
+                        <span className="text-[10px] text-slate-400 block">রিকোয়েস্ট</span>
+                        <strong className="text-white">৳{wth.amount}</strong>
+                      </div>
+                      <div>
+                        <span className="text-[10px] text-slate-400 block">ফি ({wth.feePercent}%)</span>
+                        <strong className="text-rose-400">-৳{wth.feeAmount}</strong>
+                      </div>
+                      <div>
+                        <span className="text-[10px] text-slate-400 block">নেট পেমেন্ট</span>
+                        <strong className="text-emerald-400 text-sm">৳{wth.netPayable}</strong>
+                      </div>
+                    </div>
+
+                    {wth.status === 'pending' && (
+                      <div className="grid grid-cols-2 gap-2 pt-1">
+                        <button
+                          onClick={() => handleWithdrawAction(wth.id, 'approved')}
+                          className="py-2 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs"
+                        >
+                          ✓ Approve & Pay ৳{wth.netPayable}
+                        </button>
+                        <button
+                          onClick={() => handleWithdrawAction(wth.id, 'rejected')}
+                          className="py-2 rounded-xl bg-rose-500/20 text-rose-400 font-bold text-xs"
+                        >
+                          ✕ Reject & Refund
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                ))}
+            </div>
+          </div>
+        )}
+
+        {/* ==================== TAB 6: SPIN WHEEL % ==================== */}
+        {activeTab === 'spin' && (
+          <div className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-bold text-white">স্পিন হুইল ও উইন চান্স (%)</h2>
+                <p className="text-xs text-slate-400">সব স্লটের মোট চান্স অবশ্যই ১০০% হতে হবে</p>
+              </div>
+              <div
+                className={`px-3.5 py-1.5 rounded-xl border text-xs font-bold self-start ${
+                  totalSpinProbability === 100
+                    ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-400'
+                    : 'bg-rose-500/15 border-rose-500/40 text-rose-400'
+                }`}
+              >
+                মোট চান্স: {totalSpinProbability}% {totalSpinProbability === 100 ? '✓ সঠিক' : '(১০০% করুন)'}
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {spinSegments.map((seg, idx) => (
+                <div key={seg.id} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-3.5 space-y-2.5">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2">
+                      <span className="w-3.5 h-3.5 rounded-full" style={{ backgroundColor: seg.color }} />
+                      <span className="text-xs font-bold text-slate-300">স্লট #{idx + 1}</span>
+                    </div>
+                    <span className="text-xs font-extrabold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-400">
+                      চান্স: {seg.probability}%
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-3 gap-2">
+                    <div>
+                      <label className="block text-[10px] text-slate-400 mb-1">লেবেল</label>
+                      <input
+                        type="text"
+                        value={seg.label}
+                        onChange={e => handleUpdateSpinSegment(seg.id, 'label', e.target.value)}
+                        className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-white"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-[10px] text-slate-400 mb-1">প্রাইজ (৳)</label>
+                      <input
+                        type="number"
+                        value={seg.amount}
+                        onChange={e => handleUpdateSpinSegment(seg.id, 'amount', e.target.value)}
+                        className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-emerald-400 font-bold"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-[10px] text-slate-400 mb-1">চান্স (%)</label>
+                      <input
+                        type="number"
+                        min="0"
+                        max="100"
+                        value={seg.probability}
+                        onChange={e => handleUpdateSpinSegment(seg.id, 'probability', e.target.value)}
+                        className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-amber-400 font-bold"
+                      />
+                    </div>
+                  </div>
+
+                  <input
+                    type="range"
+                    min="0"
+                    max="100"
+                    value={seg.probability}
+                    onChange={e => handleUpdateSpinSegment(seg.id, 'probability', e.target.value)}
+                    className="w-full accent-amber-500"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <button
+              onClick={() => {
+                if (totalSpinProbability !== 100) {
+                  showToast('সব স্লটের মোট চান্স অবশ্যই ১০০% হতে হবে!', 'error');
+                  return;
+                }
+                showToast('স্পিন হুইলের উইন চান্স % সেভ হয়েছে!');
+              }}
+              className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-500 text-slate-950 font-bold text-sm"
+            >
+              স্পিন সেটিংস সেভ করুন
+            </button>
+          </div>
+        )}
+
+        {/* ==================== TAB 7: REFER COMMISSION & SPINS ==================== */}
+        {activeTab === 'refer' && (
+          <div className="space-y-4">
+            <div>
+              <h2 className="text-lg sm:text-2xl font-bold text-white">রেফার কমিশন (%) ও স্পিন কন্ট্রোল</h2>
+              <p className="text-xs text-slate-400">ডিপোজিটে কোনো কমিশন নেই — শুধু টিকিট কিনলেই কমিশন ও স্পিন যুক্ত হবে</p>
+            </div>
+
+            <div className="bg-gradient-to-r from-amber-500/15 via-[#0F172A] to-emerald-500/15 border border-amber-500/40 rounded-2xl p-4 space-y-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="px-2 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30 text-[10px] font-bold">
+                  ডিপোজিটে কোনো টাকা নেই (৳0)
+                </span>
+                <span className="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[10px] font-bold">
+                  টিকিট ক্রয়ে অ্যাক্টিভ
+                </span>
+              </div>
+              <p className="text-xs text-slate-200 leading-relaxed">
+                মেম্বার ডিপোজিট করার পর যখন যেকোনো মূল্যের <strong>টিকিট কিনে Active</strong> হবে, তখনই ওই টিকিটের দামের ওপর নির্ধারিত পার্সেন্টেজ (%) কমিশন ও ফ্রি স্পিন আপলাইন পাবে।
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+              {referConfig.levels.map(lvl => (
+                <div key={lvl.level} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-3.5">
+                  <div className="flex items-center justify-between">
+                    <span className="px-2.5 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-xs font-extrabold">
+                      LEVEL {lvl.level}
+                    </span>
+                    <span className="text-[11px] text-slate-400">{lvl.title}</span>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs text-slate-400 mb-1">টিকিট মূল্যের ওপর কমিশন (%)</label>
+                    <div className="relative">
+                      <input
+                        type="number"
+                        min="0"
+                        max="50"
+                        value={lvl.commissionPercent}
+                        onChange={e => handleUpdateReferLevel(lvl.level, 'commissionPercent', Number(e.target.value))}
+                        className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-base font-extrabold text-amber-400"
+                      />
+                      <span className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 font-bold">%</span>
+                    </div>
+                    <p className="text-[11px] text-slate-400 mt-1">
+                      ৳২,০০০ টিকিট কিনলে পাবে: <span className="text-emerald-400 font-bold">৳{Math.round((2000 * lvl.commissionPercent) / 100)}</span>
+                    </p>
+                  </div>
+
+                  <div className="pt-2.5 border-t border-slate-800 space-y-2.5">
+                    <div className="flex items-center justify-between">
+                      <span className="text-xs font-semibold text-white">টিকিট কিনলে ফ্রি স্পিন?</span>
+                      <button
+                        onClick={() => handleUpdateReferLevel(lvl.level, 'giveSpin', !lvl.giveSpin)}
+                        className={`px-3 py-1 rounded-lg text-xs font-bold ${
+                          lvl.giveSpin ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-slate-400'
+                        }`}
+                      >
+                        {lvl.giveSpin ? 'হ্যাঁ (ON)' : 'না (OFF)'}
+                      </button>
+                    </div>
+
+                    {lvl.giveSpin && (
+                      <div>
+                        <label className="block text-[11px] text-slate-400 mb-1">কয়টি স্পিন পাবে?</label>
+                        <input
+                          type="number"
+                          min="1"
+                          max="10"
+                          value={lvl.spinCount}
+                          onChange={e => handleUpdateReferLevel(lvl.level, 'spinCount', Number(e.target.value))}
+                          className="w-full px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-bold text-emerald-400"
+                        />
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <button
+              onClick={() => showToast('টিকিট ক্রয় ভিত্তিক রেফার কমিশন ও স্পিন রুলস সেভ হয়েছে!')}
+              className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-500 text-slate-950 font-bold text-sm"
+            >
+              রেফার সেটিংস সেভ করুন
+            </button>
+          </div>
+        )}
+
+        {/* ==================== TAB 8: SALARY & DAILY TARGETS ==================== */}
+        {activeTab === 'salary' && (
+          <div className="space-y-6">
+            <div className="space-y-3">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-bold text-white">টিম স্যালারি মাইলস্টোন</h2>
+                <p className="text-xs text-slate-400">অ্যাক্টিভ মেম্বার ও টিম ডিপোজিট শর্ত অনুযায়ী স্যালারি সেট করুন</p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {salaryMilestones.map(ms => (
+                  <div key={ms.id} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <input
+                        type="text"
+                        value={ms.title}
+                        onChange={e => handleUpdateSalaryMilestone(ms.id, 'title', e.target.value)}
+                        className="flex-1 px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-white"
+                      />
+                      <span className="text-[11px] text-emerald-400 font-semibold shrink-0">{ms.claimedCount} ক্লেইম</span>
+                    </div>
+                    <div className="grid grid-cols-3 gap-2">
+                      <div>
+                        <label className="block text-[10px] text-slate-400 mb-1">অ্যাক্টিভ জন</label>
+                        <input
+                          type="number"
+                          value={ms.requiredActiveMembers}
+                          onChange={e => handleUpdateSalaryMilestone(ms.id, 'requiredActiveMembers', e.target.value)}
+                          className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-indigo-300"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-[10px] text-slate-400 mb-1">টিম ডিপোজিট</label>
+                        <input
+                          type="number"
+                          value={ms.requiredTeamDeposit}
+                          onChange={e => handleUpdateSalaryMilestone(ms.id, 'requiredTeamDeposit', e.target.value)}
+                          className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-slate-200"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-[10px] text-slate-400 mb-1">স্যালারি (৳)</label>
+                        <input
+                          type="number"
+                          value={ms.rewardAmount}
+                          onChange={e => handleUpdateSalaryMilestone(ms.id, 'rewardAmount', e.target.value)}
+                          className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-extrabold text-amber-400"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              <div>
+                <h3 className="text-lg sm:text-xl font-bold text-white">ডেইলি রেফার টার্গেট চ্যালেঞ্জ</h3>
+                <p className="text-xs text-slate-400">ডেইলি টার্গেটের ক্যাশ ও ফ্রি স্পিন রিওয়ার্ড পরিবর্তন করুন</p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {dailyTargets.map(dt => (
+                  <div key={dt.id} className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <input
+                        type="text"
+                        value={dt.title}
+                        onChange={e => handleUpdateDailyTarget(dt.id, 'title', e.target.value)}
+                        className="flex-1 px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-white"
+                      />
+                      <button
+                        onClick={() => handleUpdateDailyTarget(dt.id, 'active', !dt.active)}
+                        className={`px-2.5 py-1 rounded-lg text-[11px] font-bold ${
+                          dt.active ? 'bg-emerald-500/20 text-emerald-400' : 'bg-rose-500/20 text-rose-400'
+                        }`}
+                      >
+                        {dt.active ? 'Active' : 'Off'}
+                      </button>
+                    </div>
+                    <div className="grid grid-cols-3 gap-2">
+                      <div>
+                        <label className="block text-[10px] text-slate-400 mb-1">টার্গেট (জন)</label>
+                        <input
+                          type="number"
+                          value={dt.targetCount}
+                          onChange={e => handleUpdateDailyTarget(dt.id, 'targetCount', e.target.value)}
+                          className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-white"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-[10px] text-slate-400 mb-1">ক্যাশ (৳)</label>
+                        <input
+                          type="number"
+                          value={dt.rewardCash}
+                          onChange={e => handleUpdateDailyTarget(dt.id, 'rewardCash', e.target.value)}
+                          className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-emerald-400"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-[10px] text-slate-400 mb-1">ফ্রি স্পিন</label>
+                        <input
+                          type="number"
+                          value={dt.rewardSpins}
+                          onChange={e => handleUpdateDailyTarget(dt.id, 'rewardSpins', e.target.value)}
+                          className="w-full px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-bold text-amber-400"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <button
+                onClick={() => showToast('টিম স্যালারি ও ডেইলি টার্গেট সেটিংস সেভ করা হয়েছে!')}
+                className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-500 text-slate-950 font-bold text-sm"
+              >
+                সব পরিবর্তন সেভ করুন
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* ==================== TAB 9: SETTINGS ==================== */}
+        {activeTab === 'settings' && (
+          <div className="space-y-4">
+            <div>
+              <h2 className="text-lg sm:text-2xl font-bold text-white">সিস্টেম ও পেমেন্ট সেটিংস</h2>
+              <p className="text-xs text-slate-400">ডিপোজিট নম্বর, উইথড্র ফি % ও সময়সূচি নিয়ন্ত্রণ করুন</p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-3">
+                <h3 className="font-bold text-amber-400 text-xs">ডিপোজিট এজেন্ট / পার্সোনাল নম্বর</h3>
+                <div>
+                  <label className="block text-[11px] text-slate-400 mb-1">bKash নম্বর</label>
+                  <input
+                    type="text"
+                    value={platformSettings.bkashAgent}
+                    onChange={e => setPlatformSettings({ ...platformSettings, bkashAgent: e.target.value })}
+                    className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white font-mono"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[11px] text-slate-400 mb-1">Nagad নম্বর</label>
+                  <input
+                    type="text"
+                    value={platformSettings.nagadAgent}
+                    onChange={e => setPlatformSettings({ ...platformSettings, nagadAgent: e.target.value })}
+                    className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white font-mono"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[11px] text-slate-400 mb-1">Rocket নম্বর</label>
+                  <input
+                    type="text"
+                    value={platformSettings.rocketAgent}
+                    onChange={e => setPlatformSettings({ ...platformSettings, rocketAgent: e.target.value })}
+                    className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white font-mono"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[11px] text-slate-400 mb-1">টেলিগ্রাম সাপোর্ট লিংক</label>
+                  <input
+                    type="text"
+                    value={platformSettings.telegramSupport}
+                    onChange={e => setPlatformSettings({ ...platformSettings, telegramSupport: e.target.value })}
+                    className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-indigo-300"
+                  />
+                </div>
+              </div>
+
+              <div className="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-3">
+                <h3 className="font-bold text-amber-400 text-xs">উইথড্র রুলস ও ফি কন্ট্রোল</h3>
+                <div className="grid grid-cols-2 gap-2.5">
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">সর্বনিম্ন উইথড্র (৳)</label>
+                    <input
+                      type="number"
+                      value={platformSettings.minWithdraw}
+                      onChange={e => setPlatformSettings({ ...platformSettings, minWithdraw: Number(e.target.value) })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white font-bold"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">গুণিতক নিয়ম (৳)</label>
+                    <input
+                      type="number"
+                      value={platformSettings.withdrawMultiple}
+                      onChange={e => setPlatformSettings({ ...platformSettings, withdrawMultiple: Number(e.target.value) })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white font-bold"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">উইথড্র ফি (%)</label>
+                    <input
+                      type="number"
+                      value={platformSettings.withdrawFeePercent}
+                      onChange={e => setPlatformSettings({ ...platformSettings, withdrawFeePercent: Number(e.target.value) })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm text-rose-400 font-bold"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">মেইনটেন্যান্স মোড</label>
+                    <button
+                      onClick={() => setPlatformSettings({ ...platformSettings, maintenanceMode: !platformSettings.maintenanceMode })}
+                      className={`w-full py-2 rounded-xl text-xs font-bold border ${
+                        platformSettings.maintenanceMode
+                          ? 'bg-rose-500/20 border-rose-500 text-rose-400'
+                          : 'bg-emerald-500/15 border-emerald-500/40 text-emerald-400'
+                      }`}
+                    >
+                      {platformSettings.maintenanceMode ? 'Maintenance ON' : 'Site Live'}
+                    </button>
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">উইথড্র শুরু</label>
+                    <input
+                      type="text"
+                      value={platformSettings.withdrawStartTime}
+                      onChange={e => setPlatformSettings({ ...platformSettings, withdrawStartTime: e.target.value })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[11px] text-slate-400 mb-1">উইথড্র শেষ</label>
+                    <input
+                      type="text"
+                      value={platformSettings.withdrawEndTime}
+                      onChange={e => setPlatformSettings({ ...platformSettings, withdrawEndTime: e.target.value })}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              onClick={() => showToast('প্ল্যাটফর্মের সকল সেটিংস সেভ করা হয়েছে!')}
+              className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-500 text-slate-950 font-bold text-sm"
+            >
+              সিস্টেম সেটিংস সেভ করুন
+            </button>
+          </div>
+        )}
+      </main>
+
+      {/* ============================================================== */}
+      {/* MODAL 1: COMPLETE USER DETAILS (MOBILE BOTTOM-SHEET / MODAL)   */}
+      {/* ============================================================== */}
+      {selectedUserModal && (
+        <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+          <div className="bg-[#0B1120] border-t sm:border border-slate-700 rounded-t-3xl sm:rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl">
+            <div className="p-4 sm:p-5 border-b border-slate-800 flex items-center justify-between sticky top-0 bg-[#0B1120] z-10">
+              <div>
+                <div className="flex items-center gap-2">
+                  <h3 className="text-base sm:text-xl font-extrabold text-white">{selectedUserModal.name}</h3>
+                  <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-amber-500/15 text-amber-400 border border-amber-500/30">
+                    {selectedUserModal.id}
+                  </span>
+                </div>
+                <p className="text-[11px] text-slate-400 mt-0.5">
+                  {selectedUserModal.phone} • আপলাইন: {selectedUserModal.referredBy}
+                </p>
+              </div>
+              <button
+                onClick={() => setSelectedUserModal(null)}
+                className="w-8 h-8 rounded-xl bg-slate-800 flex items-center justify-center text-slate-300"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="p-4 sm:p-5 space-y-5">
+              {/* Financial Summary */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                <div className="bg-slate-900 border border-slate-800 rounded-2xl p-3">
+                  <p className="text-[11px] text-slate-400">বর্তমান ব্যালেন্স</p>
+                  <p className="text-base sm:text-xl font-black text-amber-400 mt-0.5">৳{selectedUserModal.balance.toLocaleString()}</p>
+                </div>
+                <div className="bg-slate-900 border border-slate-800 rounded-2xl p-3">
+                  <p className="text-[11px] text-slate-400">মোট ডিপোজিট</p>
+                  <p className="text-base sm:text-xl font-black text-emerald-400 mt-0.5">৳{selectedUserModal.totalDeposit.toLocaleString()}</p>
+                </div>
+                <div className="bg-slate-900 border border-slate-800 rounded-2xl p-3">
+                  <p className="text-[11px] text-slate-400">মোট উইথড্র</p>
+                  <p className="text-base sm:text-xl font-black text-rose-400 mt-0.5">৳{selectedUserModal.totalWithdraw.toLocaleString()}</p>
+                </div>
+                <div className="bg-slate-900 border border-slate-800 rounded-2xl p-3">
+                  <p className="text-[11px] text-slate-400">ওয়ালেট ও স্পিন</p>
+                  <p className="text-xs font-bold text-white mt-0.5">{selectedUserModal.walletInfo.method}: {selectedUserModal.walletInfo.number}</p>
+                  <p className="text-xs font-bold text-indigo-400">স্পিন: {selectedUserModal.spinsAvailable} টি</p>
+                </div>
+              </div>
+
+              {/* Admin Controls */}
+              <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-3.5 grid grid-cols-1 md:grid-cols-3 gap-3">
+                <div>
+                  <label className="block text-[11px] text-slate-400 mb-1">ব্যালেন্স অ্যাড / কর্তন (৳)</label>
+                  <div className="flex gap-1.5">
+                    <input
+                      type="number"
+                      placeholder="টাকা লিখুন"
+                      value={balanceAdjustInput}
+                      onChange={e => setBalanceAdjustInput(e.target.value)}
+                      className="w-full px-2.5 py-1.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white"
+                    />
+                    <button
+                      onClick={() => handleAdjustUserBalance(selectedUserModal.id, 'add')}
+                      className="px-2.5 py-1.5 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs shrink-0"
+                    >
+                      +Add
+                    </button>
+                    <button
+                      onClick={() => handleAdjustUserBalance(selectedUserModal.id, 'deduct')}
+                      className="px-2.5 py-1.5 rounded-xl bg-rose-500/20 text-rose-400 font-bold text-xs shrink-0"
+                    >
+                      -Cut
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-[11px] text-slate-400 mb-1">ফ্রি স্পিন যোগ / কর্তন</label>
+                  <div className="flex gap-1.5">
+                    <input
+                      type="number"
+                      placeholder="স্পিন সংখ্যা"
+                      value={spinAdjustInput}
+                      onChange={e => setSpinAdjustInput(e.target.value)}
+                      className="w-full px-2.5 py-1.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white"
+                    />
+                    <button
+                      onClick={() => handleAdjustUserSpins(selectedUserModal.id, 'add')}
+                      className="px-2.5 py-1.5 rounded-xl bg-indigo-500 text-white font-bold text-xs shrink-0"
+                    >
+                      +Spin
+                    </button>
+                    <button
+                      onClick={() => handleAdjustUserSpins(selectedUserModal.id, 'deduct')}
+                      className="px-2.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs shrink-0"
+                    >
+                      -Cut
+                    </button>
+                  </div>
+                </div>
+
+                <div className="flex flex-col justify-end">
+                  <button
+                    onClick={() => handleToggleUserStatus(selectedUserModal.id)}
+                    className={`w-full py-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 ${
+                      selectedUserModal.status === 'active'
+                        ? 'bg-rose-500/20 text-rose-400 border border-rose-500/30'
+                        : 'bg-emerald-500 text-slate-950'
+                    }`}
+                  >
+                    {selectedUserModal.status === 'active' ? <Lock className="w-3.5 h-3.5" /> : <Unlock className="w-3.5 h-3.5" />}
+                    {selectedUserModal.status === 'active' ? 'অ্যাকাউন্ট সাসপেন্ড করুন' : 'অ্যাকাউন্ট আনব্লক করুন'}
+                  </button>
+                </div>
+              </div>
+
+              {/* Owned Tickets List */}
+              <div className="space-y-2">
+                <h4 className="text-xs sm:text-sm font-bold text-white flex items-center gap-1.5">
+                  <Ticket className="w-4 h-4 text-amber-400" />
+                  কেনা টিকিট সমূহ ({selectedUserModal.ticketsOwned.length} টি)
+                </h4>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  {selectedUserModal.ticketsOwned.map(tkt => (
+                    <div key={tkt.serial} className="bg-slate-900 border border-slate-800 rounded-xl p-3">
+                      <div className="flex items-center justify-between">
+                        <span className="font-bold text-xs text-amber-400">{tkt.name}</span>
+                        <span className="text-[10px] font-mono text-slate-400">{tkt.serial}</span>
+                      </div>
+                      <p className="text-xs text-white mt-1">মূল্য: ৳{tkt.price} • দৈনিক: ৳{tkt.dailyIncome}</p>
+                      <p className="text-[10px] text-emerald-400 mt-0.5">বাকি: {tkt.daysLeft} দিন</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Level 1, 2, 3 Team Breakdown */}
+              <div className="space-y-2.5">
+                <h4 className="text-xs sm:text-sm font-bold text-white flex items-center gap-1.5">
+                  <Layers className="w-4 h-4 text-indigo-400" />
+                  রেফার টিম রিপোর্ট (Level 1, 2, 3 ডিপোজিট ও অ্যাক্টিভ)
+                </h4>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {['level1', 'level2', 'level3'].map((lvlKey, idx) => {
+                    const stat = selectedUserModal.referStats[lvlKey];
+                    return (
+                      <button
+                        key={lvlKey}
+                        onClick={() => setUserModalLevelTab(lvlKey)}
+                        className={`py-2 px-2 rounded-xl text-[11px] font-bold border transition ${
+                          userModalLevelTab === lvlKey
+                            ? 'bg-amber-500 text-slate-950 border-amber-400'
+                            : 'bg-slate-900 text-slate-300 border-slate-700'
+                        }`}
+                      >
+                        Lvl {idx + 1} ({stat.activeMembers}/{stat.totalMembers})
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {(() => {
+                  const activeLevelData = selectedUserModal.referStats[userModalLevelTab];
+                  return (
+                    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 space-y-3">
+                      <div className="grid grid-cols-3 gap-2 text-center">
+                        <div className="bg-slate-950/70 rounded-xl p-2">
+                          <p className="text-[10px] text-slate-400">মোট মেম্বার</p>
+                          <p className="text-sm font-extrabold text-white">{activeLevelData.totalMembers} জন</p>
+                        </div>
+                        <div className="bg-slate-950/70 rounded-xl p-2">
+                          <p className="text-[10px] text-slate-400">অ্যাক্টিভ</p>
+                          <p className="text-sm font-extrabold text-emerald-400">{activeLevelData.activeMembers} জন</p>
+                        </div>
+                        <div className="bg-slate-950/70 rounded-xl p-2">
+                          <p className="text-[10px] text-slate-400">মোট ডিপোজিট</p>
+                          <p className="text-sm font-extrabold text-amber-400">৳{activeLevelData.totalDeposit.toLocaleString()}</p>
+                        </div>
+                      </div>
+
+                      {activeLevelData.members.length > 0 ? (
+                        <div className="space-y-2">
+                          {activeLevelData.members.map((m, i) => (
+                            <div key={i} className="bg-slate-950/70 border border-slate-800/80 rounded-xl p-2.5 flex items-center justify-between text-xs">
+                              <div>
+                                <p className="font-bold text-white">{m.name}</p>
+                                <p className="text-[10px] text-slate-400">{m.phone} • <span className="text-indigo-300">{m.ticket}</span></p>
+                              </div>
+                              <div className="text-right">
+                                <p className="font-bold text-emerald-400">৳{m.deposit.toLocaleString()}</p>
+                                <span className={`text-[10px] font-bold ${m.active ? 'text-emerald-400' : 'text-slate-500'}`}>
+                                  {m.active ? '● Active' : '○ Inactive'}
+                                </span>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <p className="text-xs text-slate-500 text-center py-2">এই লেভেলে কোনো মেম্বার নেই</p>
+                      )}
+                    </div>
+                  );
+                })()}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ============================================================== */}
+      {/* MODAL 2: PACKAGE BUYER DETAILS                                 */}
+      {/* ============================================================== */}
+      {selectedPackageBuyersModal && (
+        <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+          <div className="bg-[#0B1120] border-t sm:border border-slate-700 rounded-t-3xl sm:rounded-3xl max-w-xl w-full p-4 sm:p-5 space-y-3.5 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div>
+                <h3 className="text-base font-extrabold text-white">
+                  {selectedPackageBuyersModal.name} (৳{selectedPackageBuyersModal.price})
+                </h3>
+                <p className="text-xs text-slate-400">দৈনিক আয়: ৳{selectedPackageBuyersModal.dailyIncome} ({selectedPackageBuyersModal.profitPercent}%)</p>
+              </div>
+              <button
+                onClick={() => setSelectedPackageBuyersModal(null)}
+                className="w-8 h-8 rounded-xl bg-slate-800 flex items-center justify-center text-slate-300"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="space-y-2 max-h-72 overflow-y-auto">
+              {users
+                .filter(u => u.ticketsOwned.some(t => t.name === selectedPackageBuyersModal.name))
+                .map(holder => {
+                  const tkt = holder.ticketsOwned.find(t => t.name === selectedPackageBuyersModal.name);
+                  return (
+                    <div key={holder.id} className="bg-slate-900 border border-slate-800 rounded-xl p-3 flex items-center justify-between">
+                      <div>
+                        <p className="font-bold text-xs sm:text-sm text-white">{holder.name} <span className="text-xs text-slate-400">({holder.phone})</span></p>
+                        <p className="text-[11px] text-slate-400">সিরিয়াল: <span className="text-amber-400 font-mono">{tkt?.serial}</span></p>
+                      </div>
+                      <span className="text-[11px] font-bold px-2 py-1 rounded-lg bg-emerald-500/15 text-emerald-400">
+                        বাকি {tkt?.daysLeft} দিন
+                      </span>
+                    </div>
+                  );
+                })}
+              {users.filter(u => u.ticketsOwned.some(t => t.name === selectedPackageBuyersModal.name)).length === 0 && (
+                <p className="text-xs text-slate-400 text-center py-5">
+                  মোট অ্যাক্টিভ হোল্ডার: {selectedPackageBuyersModal.activeHolders} জন
+                </p>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="src/index.css">
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</file>
+
+<file path="src/main.tsx">
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.tsx'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+</file>
+
+<file path=".gitignore">
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+</file>
+
+<file path="eslint.config.js">
+import js from '@eslint/js'
+import globals from 'globals'
+import reactHooks from 'eslint-plugin-react-hooks'
+import reactRefresh from 'eslint-plugin-react-refresh'
+import tseslint from 'typescript-eslint'
+import { defineConfig, globalIgnores } from 'eslint/config'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      js.configs.recommended,
+      tseslint.configs.recommended,
+      reactHooks.configs.flat.recommended,
+      reactRefresh.configs.vite,
+    ],
+    languageOptions: {
+      globals: globals.browser,
+    },
+  },
+])
+</file>
+
+<file path="index.html">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tixhub-admin</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+</file>
+
+<file path="package.json">
+{
+  "name": "tixhub-admin",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "@vitejs/plugin-react": "^6.3.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.73.0",
+    "vite": "^8.4.0"
+  }
+}
+</file>
+
+<file path="postcss.config.js">
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+</file>
+
+<file path="README.md">
+# React + TypeScript + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
+
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+
+```
+
+You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+
+```
+</file>
+
+<file path="tailwind.config.js">
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  theme: { extend: {} },
+  plugins: [],
+}
+</file>
+
+<file path="tsconfig.app.json">
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "es2023",
+    "lib": ["ES2023", "DOM"],
+    "module": "esnext",
+    "types": ["vite/client"],
+    "allowArbitraryExtensions": true,
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"]
+}
+</file>
+
+<file path="tsconfig.json">
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
+</file>
+
+<file path="tsconfig.node.json">
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    "target": "es2023",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "module": "nodenext",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    /* Linting */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["vite.config.ts"]
+}
+</file>
+
+<file path="vite.config.ts">
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
+
+// https://vite.dev/config/
+export default defineConfig({
+  devtools: {
+    // Remove this `apply` property to enable devtools for build as well
+    apply: 'serve',
+  },
+  plugins: [react()],
+})
+</file>
+
+</files>
